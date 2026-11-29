@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28T23:43:10.677Z",
+ "generatedAt": "2026-11-29T07:35:57.190Z",
  "electionDate": "2026-11-03",
  "source": {
   "name": "Wikipedia",
@@ -30381,23 +30381,21 @@
       {
        "name": "Michael Baumgartner",
        "party": "R",
-       "votes": 163507,
-       "percentage": 52,
-       "winner": true
+       "votes": 173026,
+       "percentage": 52.1,
+       "winner": false
       },
       {
        "name": "Carmela Conroy",
        "party": "D",
-       "votes": 149609,
-       "percentage": 47.6,
+       "votes": 157718,
+       "percentage": 47.5,
        "winner": false
       }
      ],
-     "totalVotes": 313116,
-     "winner": "Michael Baumgartner",
-     "runoff": false,
-     "source": "infobox",
-     "calledAt": "2026-11-13T01:52:56.307Z"
+     "totalVotes": 331957,
+     "winner": null,
+     "runoff": false
     },
     "headline": {
      "basis": "latest-poll",
@@ -34308,19 +34306,19 @@
        {
         "name": "Xavier Becerra",
         "party": "D",
-        "votes": 8740676,
+        "votes": 8740865,
         "percentage": 65.66,
         "winner": true
        },
        {
         "name": "Steve Hilton",
         "party": "R",
-        "votes": 4571042,
+        "votes": 4571086,
         "percentage": 34.34,
         "winner": false
        }
       ],
-      "totalVotes": 13311718,
+      "totalVotes": 13311951,
       "winner": "Xavier Becerra",
       "runoff": false,
       "calledAt": "2026-11-04T14:51:41.043Z"
