@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T22:40:23.709Z",
+ "generatedAt": "2026-12-01T16:11:38.077Z",
  "electionDate": "2026-11-03",
  "source": {
   "name": "Wikipedia",
@@ -15050,7 +15050,7 @@
        "winner": false
       }
      ],
-     "totalVotes": 369388,
+     "totalVotes": 370255,
      "winner": "Hillary Scholten",
      "runoff": false,
      "calledAt": "2026-11-08T17:04:16.984Z"
@@ -31471,14 +31471,14 @@
       {
        "name": "Tony Wied",
        "party": "R",
-       "votes": 191822,
+       "votes": 177258,
        "percentage": 53.92,
        "winner": true
       },
       {
        "name": "Rick Crosson",
        "party": "D",
-       "votes": 148172,
+       "votes": 151471,
        "percentage": 46.08,
        "winner": false
       }
@@ -33050,28 +33050,28 @@
      "results": {
       "candidates": [
        {
-        "name": "Jonathan Kreiss-Tomkins Zac Johnson",
+        "name": "Jonathan Kreiss-Tomkins",
         "party": "D",
         "votes": 145546,
         "percentage": 51.09,
         "winner": true
        },
        {
-        "name": "Bernadette Wilson Mike Shower",
+        "name": "Bernadette Wilson",
         "party": "R",
         "votes": 79363,
         "percentage": 27.86,
         "winner": false
        },
        {
-        "name": "Dave Bronson Josh Church",
+        "name": "Dave Bronson",
         "party": "R",
         "votes": 38785,
         "percentage": 13.61,
         "winner": false
        },
        {
-        "name": "Treg Taylor Candice English",
+        "name": "Treg Taylor",
         "party": "R",
         "votes": 20383,
         "percentage": 7.15,
@@ -33079,9 +33079,9 @@
        }
       ],
       "totalVotes": 284905,
-      "winner": "Jonathan Kreiss-Tomkins Zac Johnson",
+      "winner": "Jonathan Kreiss-Tomkins",
       "runoff": false,
-      "calledAt": "2026-11-17T16:07:44.818Z"
+      "calledAt": "2026-12-01T16:11:38.077Z"
      },
      "ratings": [
       {
@@ -33363,14 +33363,14 @@
         "name": "Katie Hobbs",
         "party": "D",
         "votes": 1434824,
-        "percentage": 55.63,
+        "percentage": 55.67,
         "winner": true
        },
        {
         "name": "Andy Biggs",
         "party": "R",
         "votes": 1094393,
-        "percentage": 42.43,
+        "percentage": 42.46,
         "winner": false
        },
        {
@@ -33388,7 +33388,7 @@
         "winner": false
        }
       ],
-      "totalVotes": 2579147,
+      "totalVotes": 2577410,
       "winner": "Katie Hobbs",
       "runoff": false,
       "calledAt": "2026-11-20T11:47:52.437Z"
@@ -35578,7 +35578,7 @@
         "winner": false
        }
       ],
-      "totalVotes": 1296546,
+      "totalVotes": 1296547,
       "winner": "Ned Lamont",
       "runoff": false,
       "calledAt": "2026-11-27T01:46:00.559Z"
@@ -39970,13 +39970,13 @@
      ],
      "headline": {
       "basis": "simple-average",
-      "detail": "Simple average of 2 polls from the last 30 days (newest per pollster)",
+      "detail": "Simple average of 1 poll from the last 30 days (newest per pollster)",
       "values": {
-       "JB Pritzker": 58,
-       "Darren Bailey": 38.5
+       "JB Pritzker": 57,
+       "Darren Bailey": 36
       },
       "leader": "JB Pritzker",
-      "margin": 19.5
+      "margin": 21
      },
      "consensus": {
       "rating": "Safe D",
@@ -44436,14 +44436,14 @@
        {
         "name": "Wes Moore",
         "party": "D",
-        "votes": 1477864,
+        "votes": 1477881,
         "percentage": 65.38,
         "winner": true
        },
        {
         "name": "Dan Cox",
         "party": "R",
-        "votes": 684053,
+        "votes": 684056,
         "percentage": 30.26,
         "winner": false
        },
@@ -44462,7 +44462,7 @@
         "winner": false
        }
       ],
-      "totalVotes": 2260585,
+      "totalVotes": 2260605,
       "winner": "Wes Moore",
       "runoff": false,
       "calledAt": "2026-11-04T14:51:41.043Z"
@@ -49090,21 +49090,21 @@
         "name": "Kurt Alme",
         "party": "R",
         "votes": 235693,
-        "percentage": 48.17,
+        "percentage": 48.15,
         "winner": true
        },
        {
         "name": "Seth Bodnar",
         "party": "I",
         "votes": 184574,
-        "percentage": 37.72,
+        "percentage": 37.71,
         "winner": false
        },
        {
         "name": "Alani Bankhead",
         "party": "D",
         "votes": 59984,
-        "percentage": 12.26,
+        "percentage": 12.25,
         "winner": false
        },
        {
@@ -49115,7 +49115,7 @@
         "winner": false
        }
       ],
-      "totalVotes": 489269,
+      "totalVotes": 489530,
       "winner": "Kurt Alme",
       "runoff": false,
       "calledAt": "2026-11-04T17:36:41.251Z"
@@ -58949,12 +58949,12 @@
       }
      ],
      "headline": {
-      "basis": "simple-average",
-      "detail": "Simple average of 1 poll from the last 30 days (newest per pollster)",
+      "basis": "latest-poll",
+      "detail": "Most recent poll: University of New Hampshire, October 27–31, 2026",
       "values": {
        "Helena Foulkes": 55,
-       "Ken Block": 34,
-       "Aaron Guckian": 8
+       "Aaron Guckian": 8,
+       "Ken Block": 34
       },
       "leader": "Helena Foulkes",
       "margin": 21
@@ -64078,8 +64078,8 @@
       }
      ],
      "headline": {
-      "basis": "simple-average",
-      "detail": "Simple average of 1 poll from the last 30 days (newest per pollster)",
+      "basis": "latest-poll",
+      "detail": "Most recent poll: University of New Hampshire, October 27–31, 2026",
       "values": {
        "Phil Scott": 43,
        "Amanda Janoo": 51
