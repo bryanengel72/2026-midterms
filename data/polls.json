@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T16:11:38.077Z",
+ "generatedAt": "2026-12-02T15:09:54.650Z",
  "electionDate": "2026-11-03",
  "source": {
   "name": "Wikipedia",
@@ -7256,23 +7256,21 @@
       {
        "name": "Tom McClintock",
        "party": "R",
-       "votes": 130858,
-       "percentage": 56.2,
+       "votes": 165144,
+       "percentage": 55.57,
        "winner": true
       },
       {
        "name": "Michael Masuda",
        "party": "D",
-       "votes": 102154,
-       "percentage": 43.8,
+       "votes": 132029,
+       "percentage": 44.43,
        "winner": false
       }
      ],
-     "totalVotes": 233012,
+     "totalVotes": 297173,
      "winner": "Tom McClintock",
      "runoff": false,
-     "source": "infobox",
-     "reporting": 76,
      "calledAt": "2026-11-10T20:59:40.488Z"
     },
     "headline": null,
@@ -7442,23 +7440,21 @@
       {
        "name": "Richard Pan",
        "party": "D",
-       "votes": 108065,
-       "percentage": 58.6,
+       "votes": 164078,
+       "percentage": 58.88,
        "winner": true
       },
       {
        "name": "Kevin Kiley",
        "party": "I",
-       "votes": 76313,
-       "percentage": 41.4,
+       "votes": 114581,
+       "percentage": 41.12,
        "winner": false
       }
      ],
-     "totalVotes": 184378,
+     "totalVotes": 278659,
      "winner": "Richard Pan",
      "runoff": false,
-     "source": "infobox",
-     "reporting": 63,
      "calledAt": "2026-11-10T20:59:40.488Z"
     },
     "headline": {
@@ -7589,23 +7585,21 @@
       {
        "name": "Adam Gray",
        "party": "D",
-       "votes": 80249,
-       "percentage": 62.3,
+       "votes": 110254,
+       "percentage": 62.86,
        "winner": true
       },
       {
        "name": "Kevin Lincoln",
        "party": "R",
-       "votes": 48632,
-       "percentage": 37.7,
+       "votes": 65137,
+       "percentage": 37.14,
        "winner": false
       }
      ],
-     "totalVotes": 128881,
+     "totalVotes": 175391,
      "winner": "Adam Gray",
      "runoff": false,
-     "source": "infobox",
-     "reporting": 73,
      "calledAt": "2026-11-10T20:59:40.488Z"
     },
     "headline": null,
@@ -7727,23 +7721,21 @@
       {
        "name": "Jim Costa",
        "party": "D",
-       "votes": 64336,
-       "percentage": 62.7,
+       "votes": 111191,
+       "percentage": 65.12,
        "winner": true
       },
       {
        "name": "Kyle Kirkland",
        "party": "R",
-       "votes": 38319,
-       "percentage": 37.3,
+       "votes": 59546,
+       "percentage": 34.88,
        "winner": false
       }
      ],
-     "totalVotes": 102655,
+     "totalVotes": 170737,
      "winner": "Jim Costa",
      "runoff": false,
-     "source": "infobox",
-     "reporting": 61,
      "calledAt": "2026-11-10T20:59:40.488Z"
     },
     "headline": null,
@@ -7898,23 +7890,21 @@
       {
        "name": "Randy Villegas",
        "party": "D",
-       "votes": 103689,
+       "votes": 103961,
        "percentage": 68.2,
        "winner": true
       },
       {
        "name": "David Valadao",
        "party": "R",
-       "votes": 48371,
+       "votes": 48467,
        "percentage": 31.8,
        "winner": false
       }
      ],
-     "totalVotes": 152060,
+     "totalVotes": 152428,
      "winner": "Randy Villegas",
      "runoff": false,
-     "source": "infobox",
-     "reporting": 99,
      "calledAt": "2026-11-10T20:59:40.488Z"
     },
     "headline": {
@@ -8045,23 +8035,21 @@
       {
        "name": "Derek Tran",
        "party": "D",
-       "votes": 138514,
-       "percentage": 60.4,
+       "votes": 152017,
+       "percentage": 61.02,
        "winner": true
       },
       {
        "name": "Chuong Vo",
        "party": "R",
-       "votes": 90849,
-       "percentage": 39.6,
+       "votes": 97111,
+       "percentage": 38.98,
        "winner": false
       }
      ],
-     "totalVotes": 229363,
+     "totalVotes": 249128,
      "winner": "Derek Tran",
      "runoff": false,
-     "source": "infobox",
-     "reporting": 91,
      "calledAt": "2026-11-10T20:59:40.488Z"
     },
     "headline": null,
@@ -8168,42 +8156,142 @@
      {
       "name": "Marni von Wilpert",
       "party": "D",
+      "nominee": true,
       "partyName": "Democratic Party"
      },
      {
       "name": "Jim Desmond",
       "party": "R",
+      "nominee": true,
       "partyName": "Republican Party"
      }
     ],
-    "polls": [],
+    "polls": [
+     {
+      "pollster": "University of Southern California",
+      "dates": "October 22–28, 2026",
+      "start": "2026-10-22",
+      "end": "2026-10-28",
+      "sample": 474,
+      "population": "LV",
+      "moe": 4.5,
+      "values": {
+       "Jim Desmond": 40,
+       "Marni von Wilpert": 48
+      },
+      "other": null,
+      "undecided": 12
+     },
+     {
+      "pollster": "RedBox Research (D)",
+      "dates": "October 20–23, 2026",
+      "start": "2026-10-20",
+      "end": "2026-10-23",
+      "sample": 1151,
+      "population": "LV",
+      "moe": 3.6,
+      "values": {
+       "Jim Desmond": 43,
+       "Marni von Wilpert": 48
+      },
+      "other": null,
+      "undecided": 10
+     },
+     {
+      "pollster": "Tarrance Group (R)",
+      "dates": "October 17–20, 2026",
+      "start": "2026-10-17",
+      "end": "2026-10-20",
+      "sample": 410,
+      "population": "LV",
+      "moe": 4.9,
+      "values": {
+       "Jim Desmond": 44,
+       "Marni von Wilpert": 47
+      },
+      "other": null,
+      "undecided": 9
+     },
+     {
+      "pollster": "SurveyUSA",
+      "dates": "October 1 – October 7, 2026",
+      "start": "2026-10-01",
+      "end": "2026-10-07",
+      "sample": 518,
+      "population": "LV",
+      "moe": 5.2,
+      "values": {
+       "Jim Desmond": 38,
+       "Marni von Wilpert": 47
+      },
+      "other": null,
+      "undecided": 15
+     },
+     {
+      "pollster": "SurveyUSA",
+      "dates": "August 27 – September 1, 2026",
+      "start": "2026-08-27",
+      "end": "2026-09-01",
+      "sample": 522,
+      "population": "LV",
+      "moe": 5.2,
+      "values": {
+       "Jim Desmond": 42,
+       "Marni von Wilpert": 45
+      },
+      "other": null,
+      "undecided": 13
+     },
+     {
+      "pollster": "Lake Research Partners (D)",
+      "dates": "July 9–14, 2026",
+      "start": "2026-07-09",
+      "end": "2026-07-14",
+      "sample": 500,
+      "population": "LV",
+      "moe": 4.4,
+      "values": {
+       "Jim Desmond": 46,
+       "Marni von Wilpert": 48
+      },
+      "other": null,
+      "undecided": 6
+     }
+    ],
     "aggregates": [],
     "results": {
      "candidates": [
       {
        "name": "Marni von Wilpert",
        "party": "D",
-       "votes": 130516,
+       "votes": 168837,
        "percentage": 59.9,
        "winner": true
       },
       {
        "name": "Jim Desmond",
        "party": "R",
-       "votes": 87304,
+       "votes": 113040,
        "percentage": 40.1,
        "winner": false
       }
      ],
-     "totalVotes": 217820,
+     "totalVotes": 281877,
      "winner": "Marni von Wilpert",
      "runoff": false,
-     "source": "infobox",
-     "reporting": 70,
      "calledAt": "2026-11-10T20:59:40.488Z"
     },
-    "headline": null,
-    "latestPoll": null
+    "headline": {
+     "basis": "latest-poll",
+     "detail": "Most recent poll: University of Southern California, October 22–28, 2026",
+     "values": {
+      "Jim Desmond": 40,
+      "Marni von Wilpert": 48
+     },
+     "leader": "Marni von Wilpert",
+     "margin": 8
+    },
+    "latestPoll": "2026-10-28"
    },
    {
     "id": "CO-3",
@@ -16634,11 +16722,11 @@
      "calledAt": "2026-11-06T19:56:01.450Z"
     },
     "headline": {
-     "basis": "simple-average",
-     "detail": "Simple average of 1 poll from the last 30 days (newest per pollster)",
+     "basis": "latest-poll",
+     "detail": "Most recent poll: Emerson College, October 31 – November 1, 2026",
      "values": {
-      "Fred Wellman": 50,
-      "Ann Wagner": 49
+      "Ann Wagner": 49,
+      "Fred Wellman": 50
      },
      "leader": "Fred Wellman",
      "margin": 1
@@ -16967,11 +17055,11 @@
      "calledAt": "2026-11-29T17:55:26.756Z"
     },
     "headline": {
-     "basis": "simple-average",
-     "detail": "Simple average of 1 poll from the last 30 days (newest per pollster)",
+     "basis": "latest-poll",
+     "detail": "Most recent poll: Emerson College, October 31 – November 1, 2026",
      "values": {
-      "Sam Forstag": 49,
       "Aaron Flint": 49,
+      "Sam Forstag": 49,
       "Nick Sheedy": 3
      },
      "leader": null,
@@ -30784,19 +30872,19 @@
       {
        "name": "Mitchell Berman",
        "party": "D",
-       "votes": 158839,
-       "percentage": 51.96,
+       "votes": 158860,
+       "percentage": 51.89,
        "winner": true
       },
       {
        "name": "Bryan Steil",
        "party": "R",
-       "votes": 146885,
-       "percentage": 48.04,
+       "votes": 146897,
+       "percentage": 47.99,
        "winner": false
       }
      ],
-     "totalVotes": 305724,
+     "totalVotes": 306126,
      "winner": "Mitchell Berman",
      "runoff": false,
      "calledAt": "2026-11-12T11:23:37.734Z"
@@ -30992,33 +31080,33 @@
       {
        "name": "Rebecca Cooke",
        "party": "D",
-       "votes": 172757,
-       "percentage": 52.44,
+       "votes": 173080,
+       "percentage": 52.39,
        "winner": true
       },
       {
        "name": "Derrick Van Orden",
        "party": "R",
-       "votes": 150873,
-       "percentage": 45.79,
+       "votes": 151211,
+       "percentage": 45.77,
        "winner": false
       },
       {
        "name": "Alexander Kent",
        "party": "I",
-       "votes": 4035,
-       "percentage": 1.22,
+       "votes": 4047,
+       "percentage": 1.23,
        "winner": false
       },
       {
        "name": "Rustin Provance",
        "party": "I",
-       "votes": 1799,
+       "votes": 1801,
        "percentage": 0.55,
        "winner": false
       }
      ],
-     "totalVotes": 329464,
+     "totalVotes": 330366,
      "winner": "Rebecca Cooke",
      "runoff": false,
      "calledAt": "2026-11-08T01:34:25.734Z"
@@ -31169,40 +31257,40 @@
       {
        "name": "Glenn Grothman",
        "party": "R",
-       "votes": 172138,
-       "percentage": 52.78,
+       "votes": 172232,
+       "percentage": 52.76,
        "winner": true
       },
       {
        "name": "Brad Smith",
        "party": "D",
-       "votes": 141346,
-       "percentage": 43.34,
+       "votes": 141399,
+       "percentage": 43.32,
        "winner": false
       },
       {
        "name": "Elizabeth Fitzgibbon",
        "party": "I",
-       "votes": 5282,
+       "votes": 5286,
        "percentage": 1.62,
        "winner": false
       },
       {
        "name": "Michael Thurow",
        "party": "I",
-       "votes": 3879,
+       "votes": 3881,
        "percentage": 1.19,
        "winner": false
       },
       {
        "name": "Matthew Arndt",
        "party": "G",
-       "votes": 3491,
+       "votes": 3494,
        "percentage": 1.07,
        "winner": false
       }
      ],
-     "totalVotes": 326136,
+     "totalVotes": 326423,
      "winner": "Glenn Grothman",
      "runoff": false,
      "calledAt": "2026-11-30T22:40:23.709Z"
@@ -31336,18 +31424,18 @@
        "name": "Michael Alfonso",
        "party": "R",
        "votes": 191822,
-       "percentage": 56.42,
+       "percentage": 56.29,
        "winner": true
       },
       {
        "name": "Fred Clark",
        "party": "D",
        "votes": 148172,
-       "percentage": 43.58,
+       "percentage": 43.62,
        "winner": false
       }
      ],
-     "totalVotes": 339994,
+     "totalVotes": 340789,
      "winner": "Michael Alfonso",
      "runoff": false,
      "calledAt": "2026-11-08T01:34:25.734Z"
@@ -31471,19 +31559,19 @@
       {
        "name": "Tony Wied",
        "party": "R",
-       "votes": 177258,
-       "percentage": 53.92,
+       "votes": 177291,
+       "percentage": 54.08,
        "winner": true
       },
       {
        "name": "Rick Crosson",
        "party": "D",
-       "votes": 151471,
-       "percentage": 46.08,
+       "votes": 150334,
+       "percentage": 45.86,
        "winner": false
       }
      ],
-     "totalVotes": 328729,
+     "totalVotes": 327814,
      "winner": "Tony Wied",
      "runoff": false,
      "calledAt": "2026-11-17T03:56:48.639Z"
@@ -33306,11 +33394,11 @@
       }
      ],
      "headline": {
-      "basis": "simple-average",
-      "detail": "Simple average of 1 poll from the last 30 days (newest per pollster)",
+      "basis": "latest-poll",
+      "detail": "Most recent poll: AtlasIntel, October 28 – November 1, 2026",
       "values": {
-       "Jonathan Kreiss-Tomkins": 52,
        "Bernadette Wilson": 34,
+       "Jonathan Kreiss-Tomkins": 52,
        "Dave Bronson": 9,
        "Treg Taylor": 4
       },
@@ -41515,26 +41603,26 @@
        {
         "name": "Adam Hamilton",
         "party": "D",
-        "votes": 571573,
-        "percentage": 51.18,
+        "votes": 572401,
+        "percentage": 51.17,
         "winner": true
        },
        {
         "name": "Roger Marshall",
         "party": "R",
-        "votes": 511360,
-        "percentage": 45.79,
+        "votes": 512385,
+        "percentage": 45.8,
         "winner": false
        },
        {
         "name": "David Graham",
         "party": "L",
-        "votes": 33848,
+        "votes": 33947,
         "percentage": 3.03,
         "winner": false
        }
       ],
-      "totalVotes": 1116781,
+      "totalVotes": 1118733,
       "winner": "Adam Hamilton",
       "runoff": false,
       "calledAt": "2026-11-06T04:34:10.268Z"
@@ -53133,15 +53221,15 @@
        {
         "name": "Kathy Hochul",
         "party": "O",
-        "votes": 3659917,
-        "percentage": 59.75,
+        "votes": 3673133,
+        "percentage": 59.77,
         "winner": true
        },
        {
         "name": "Bruce Blakeman",
         "party": "O",
-        "votes": 2452383,
-        "percentage": 40.04,
+        "votes": 2458935,
+        "percentage": 40.01,
         "winner": false
        },
        {
@@ -53180,7 +53268,7 @@
         "winner": false
        }
       ],
-      "totalVotes": 6125203,
+      "totalVotes": 6145042,
       "winner": "Kathy Hochul",
       "runoff": false,
       "calledAt": "2026-11-07T18:31:35.884Z"
@@ -57343,33 +57431,33 @@
        {
         "name": "Jeff Merkley",
         "party": "D",
-        "votes": 1150832,
-        "percentage": 58.15,
+        "votes": 1151954,
+        "percentage": 58.14,
         "winner": true
        },
        {
         "name": "David Brock Smith",
         "party": "R",
-        "votes": 761775,
-        "percentage": 38.49,
+        "votes": 762717,
+        "percentage": 38.5,
         "winner": false
        },
        {
         "name": "Chris Henry",
         "party": "O",
-        "votes": 44838,
+        "votes": 44946,
         "percentage": 2.27,
         "winner": false
        },
        {
         "name": "Gary Dye",
         "party": "L",
-        "votes": 20306,
+        "votes": 20351,
         "percentage": 1.03,
         "winner": false
        }
       ],
-      "totalVotes": 1979116,
+      "totalVotes": 1981334,
       "winner": "Jeff Merkley",
       "runoff": false,
       "calledAt": "2026-11-04T09:48:11.236Z"
@@ -57518,26 +57606,26 @@
        {
         "name": "Tina Kotek",
         "party": "D",
-        "votes": 1061773,
-        "percentage": 53.33,
+        "votes": 1062797,
+        "percentage": 53.32,
         "winner": true
        },
        {
         "name": "Christine Drazan",
         "party": "R",
-        "votes": 868479,
-        "percentage": 43.62,
+        "votes": 869593,
+        "percentage": 43.63,
         "winner": false
        },
        {
         "name": "Brett Smith",
         "party": "G",
-        "votes": 58165,
-        "percentage": 2.92,
+        "votes": 58308,
+        "percentage": 2.93,
         "winner": false
        }
       ],
-      "totalVotes": 1990823,
+      "totalVotes": 1993100,
       "winner": "Tina Kotek",
       "runoff": false,
       "calledAt": "2026-11-04T11:02:27.573Z"
@@ -59787,8 +59875,8 @@
       }
      ],
      "headline": {
-      "basis": "simple-average",
-      "detail": "Simple average of 1 poll from the last 30 days (newest per pollster)",
+      "basis": "latest-poll",
+      "detail": "Most recent poll: Trafalgar Group (R), October 31 – November 1, 2026",
       "values": {
        "Alan Wilson": 54,
        "Jermaine Johnson": 39
@@ -64509,19 +64597,19 @@
        {
         "name": "David Crowley",
         "party": "D",
-        "votes": 1440993,
-        "percentage": 54,
+        "votes": 1441175,
+        "percentage": 53.9,
         "winner": true
        },
        {
         "name": "Tom Tiffany",
         "party": "R",
-        "votes": 1227676,
-        "percentage": 46,
+        "votes": 1227984,
+        "percentage": 45.93,
         "winner": false
        }
       ],
-      "totalVotes": 2668669,
+      "totalVotes": 2673809,
       "winner": "David Crowley",
       "runoff": false,
       "calledAt": "2026-11-04T06:33:10.528Z"
