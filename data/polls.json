@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T09:43:38.272Z",
+ "generatedAt": "2026-12-04T20:55:38.374Z",
  "electionDate": "2026-11-03",
  "source": {
   "name": "Wikipedia",
@@ -7256,19 +7256,19 @@
       {
        "name": "Tom McClintock",
        "party": "R",
-       "votes": 165144,
+       "votes": 165205,
        "percentage": 55.57,
        "winner": true
       },
       {
        "name": "Michael Masuda",
        "party": "D",
-       "votes": 132029,
+       "votes": 132046,
        "percentage": 44.43,
        "winner": false
       }
      ],
-     "totalVotes": 297173,
+     "totalVotes": 297251,
      "winner": "Tom McClintock",
      "runoff": false,
      "calledAt": "2026-11-10T20:59:40.488Z"
@@ -7721,19 +7721,19 @@
       {
        "name": "Jim Costa",
        "party": "D",
-       "votes": 111191,
+       "votes": 111199,
        "percentage": 65.12,
        "winner": true
       },
       {
        "name": "Kyle Kirkland",
        "party": "R",
-       "votes": 59546,
+       "votes": 59547,
        "percentage": 34.88,
        "winner": false
       }
      ],
-     "totalVotes": 170737,
+     "totalVotes": 170746,
      "winner": "Jim Costa",
      "runoff": false,
      "calledAt": "2026-11-10T20:59:40.488Z"
@@ -7890,19 +7890,19 @@
       {
        "name": "Randy Villegas",
        "party": "D",
-       "votes": 103961,
+       "votes": 103976,
        "percentage": 68.2,
        "winner": true
       },
       {
        "name": "David Valadao",
        "party": "R",
-       "votes": 48467,
+       "votes": 48471,
        "percentage": 31.8,
        "winner": false
       }
      ],
-     "totalVotes": 152428,
+     "totalVotes": 152447,
      "winner": "Randy Villegas",
      "runoff": false,
      "calledAt": "2026-11-10T20:59:40.488Z"
@@ -34629,19 +34629,19 @@
        {
         "name": "Xavier Becerra",
         "party": "D",
-        "votes": 8746845,
+        "votes": 8746865,
         "percentage": 65.66,
         "winner": true
        },
        {
         "name": "Steve Hilton",
         "party": "R",
-        "votes": 4574410,
+        "votes": 4574419,
         "percentage": 34.34,
         "winner": false
        }
       ],
-      "totalVotes": 13321255,
+      "totalVotes": 13321284,
       "winner": "Xavier Becerra",
       "runoff": false,
       "calledAt": "2026-11-04T14:51:41.043Z"
@@ -39635,26 +39635,26 @@
        {
         "name": "Juliana Stratton",
         "party": "D",
-        "votes": 2620386,
+        "votes": 2627752,
         "percentage": 62.07,
         "winner": true
        },
        {
         "name": "Don Tracy",
         "party": "R",
-        "votes": 1534193,
-        "percentage": 36.34,
+        "votes": 1538203,
+        "percentage": 36.33,
         "winner": false
        },
        {
         "name": "Whitfield Harrington Jr.",
         "party": "O",
-        "votes": 67369,
+        "votes": 67622,
         "percentage": 1.6,
         "winner": false
        }
       ],
-      "totalVotes": 4221948,
+      "totalVotes": 4233584,
       "winner": "Juliana Stratton",
       "runoff": false,
       "calledAt": "2026-11-04T06:05:40.683Z"
@@ -39881,26 +39881,26 @@
        {
         "name": "JB Pritzker",
         "party": "D",
-        "votes": 2574606,
-        "percentage": 60.82,
+        "votes": 2582134,
+        "percentage": 60.79,
         "winner": true
        },
        {
         "name": "Darren Bailey",
         "party": "R",
-        "votes": 1516219,
-        "percentage": 35.82,
+        "votes": 1520909,
+        "percentage": 35.81,
         "winner": false
        },
        {
         "name": "Collin Corbett",
         "party": "I",
-        "votes": 142368,
-        "percentage": 3.36,
+        "votes": 143014,
+        "percentage": 3.37,
         "winner": false
        }
       ],
-      "totalVotes": 4190958,
+      "totalVotes": 4247575,
       "winner": "JB Pritzker",
       "runoff": false,
       "calledAt": "2026-11-15T06:40:52.849Z"
