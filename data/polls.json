@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T17:20:43.878Z",
+ "generatedAt": "2026-12-04T09:43:38.272Z",
  "electionDate": "2026-11-03",
  "source": {
   "name": "Wikipedia",
@@ -16027,6 +16027,13 @@
       "strength": "Tossup",
       "lean": null,
       "flip": false
+     },
+     {
+      "source": "Result",
+      "rating": "Johnson",
+      "strength": null,
+      "lean": null,
+      "flip": true
      }
     ],
     "consensus": {
@@ -16034,7 +16041,7 @@
      "strength": "Lean",
      "lean": "R",
      "count": 8,
-     "of": 10
+     "of": 11
     },
     "url": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Minnesota#District_1",
     "candidates": [
@@ -16134,21 +16141,22 @@
       {
        "name": "Jake Johnson",
        "party": "D",
-       "votes": 163065,
+       "votes": 163154,
        "percentage": 49.99,
-       "winner": false
+       "winner": true
       },
       {
        "name": "Brad Finstad",
        "party": "R",
-       "votes": 162741,
+       "votes": 162837,
        "percentage": 49.89,
        "winner": false
       }
      ],
-     "totalVotes": 326197,
-     "winner": null,
-     "runoff": false
+     "totalVotes": 326382,
+     "winner": "Jake Johnson",
+     "runoff": false,
+     "calledAt": "2026-12-04T09:43:38.272Z"
     },
     "headline": {
      "basis": "latest-poll",
@@ -26020,33 +26028,33 @@
       {
        "name": "Victoria Broderick",
        "party": "D",
-       "votes": 95585,
-       "percentage": 48.87,
+       "votes": 95722,
+       "percentage": 48.89,
        "winner": true
       },
       {
        "name": "Scott DesJarlais",
        "party": "R",
-       "votes": 95305,
-       "percentage": 48.73,
+       "votes": 95363,
+       "percentage": 48.71,
        "winner": false
       },
       {
-       "name": "Dean Arnold",
+       "name": "Jacob Kristopher Anders",
        "party": "I",
-       "votes": 2833,
+       "votes": 2836,
        "percentage": 1.45,
        "winner": false
       },
       {
-       "name": "Rodney Joe King",
+       "name": "Clay Faircloth",
        "party": "I",
-       "votes": 1853,
+       "votes": 1855,
        "percentage": 0.95,
        "winner": false
       }
      ],
-     "totalVotes": 195626,
+     "totalVotes": 195790,
      "winner": "Victoria Broderick",
      "runoff": false,
      "calledAt": "2026-11-06T21:11:01.686Z"
@@ -26203,33 +26211,33 @@
       {
        "name": "Charlie Hatcher",
        "party": "R",
-       "votes": 110408,
+       "votes": 110440,
        "percentage": 51.66,
        "winner": true
       },
       {
        "name": "Chaz Molder",
        "party": "D",
-       "votes": 99841,
+       "votes": 99880,
        "percentage": 46.72,
        "winner": false
       },
       {
        "name": "James A. Johnson",
        "party": "I",
-       "votes": 2641,
+       "votes": 2642,
        "percentage": 1.24,
        "winner": false
       },
       {
        "name": "Micheal (Me-Haul) O'Leary",
        "party": "I",
-       "votes": 815,
+       "votes": 816,
        "percentage": 0.38,
        "winner": false
       }
      ],
-     "totalVotes": 213705,
+     "totalVotes": 213778,
      "winner": "Charlie Hatcher",
      "runoff": false,
      "calledAt": "2026-11-14T10:34:05.866Z"
@@ -26362,33 +26370,33 @@
       {
        "name": "Matt Van Epps",
        "party": "R",
-       "votes": 121100,
+       "votes": 121170,
        "percentage": 50.27,
        "winner": true
       },
       {
        "name": "Darden Copeland",
        "party": "D",
-       "votes": 115867,
-       "percentage": 48.1,
+       "votes": 115962,
+       "percentage": 48.11,
        "winner": false
       },
       {
        "name": "Andrew J. Koontz",
        "party": "I",
-       "votes": 2603,
+       "votes": 2607,
        "percentage": 1.08,
        "winner": false
       },
       {
        "name": "Lowell Reynolds",
        "party": "I",
-       "votes": 1316,
+       "votes": 1318,
        "percentage": 0.55,
        "winner": false
       }
      ],
-     "totalVotes": 240886,
+     "totalVotes": 241057,
      "winner": "Matt Van Epps",
      "runoff": false,
      "calledAt": "2026-11-14T10:34:05.866Z"
@@ -26530,21 +26538,21 @@
       {
        "name": "Brent Taylor",
        "party": "R",
-       "votes": 111968,
-       "percentage": 49.63,
+       "votes": 111982,
+       "percentage": 49.62,
        "winner": true
       },
       {
        "name": "Justin Pearson",
        "party": "D",
-       "votes": 109429,
-       "percentage": 48.5,
+       "votes": 109472,
+       "percentage": 48.51,
        "winner": false
       },
       {
        "name": "Dennis Clark",
        "party": "I",
-       "votes": 2413,
+       "votes": 2415,
        "percentage": 1.07,
        "winner": false
       },
@@ -26556,7 +26564,7 @@
        "winner": false
       }
      ],
-     "totalVotes": 225614,
+     "totalVotes": 225673,
      "winner": "Brent Taylor",
      "runoff": false,
      "calledAt": "2026-11-10T16:28:08.132Z"
@@ -30664,19 +30672,19 @@
       {
        "name": "Michael Baumgartner",
        "party": "R",
-       "votes": 173026,
+       "votes": 173037,
        "percentage": 52.12,
        "winner": true
       },
       {
        "name": "Carmela Conroy",
        "party": "D",
-       "votes": 157718,
+       "votes": 157742,
        "percentage": 47.51,
        "winner": false
       }
      ],
-     "totalVotes": 331957,
+     "totalVotes": 331994,
      "winner": "Michael Baumgartner",
      "runoff": false,
      "calledAt": "2026-11-30T22:40:23.709Z"
@@ -31798,7 +31806,7 @@
    },
    {
     "source": "Result",
-    "D": 259,
+    "D": 260,
     "R": 173,
     "tossup": 0
    }
@@ -34621,19 +34629,19 @@
        {
         "name": "Xavier Becerra",
         "party": "D",
-        "votes": 8740865,
+        "votes": 8746845,
         "percentage": 65.66,
         "winner": true
        },
        {
         "name": "Steve Hilton",
         "party": "R",
-        "votes": 4571086,
+        "votes": 4574410,
         "percentage": 34.34,
         "winner": false
        }
       ],
-      "totalVotes": 13311951,
+      "totalVotes": 13321255,
       "winner": "Xavier Becerra",
       "runoff": false,
       "calledAt": "2026-11-04T14:51:41.043Z"
@@ -50320,28 +50328,28 @@
      "results": {
       "candidates": [
        {
-        "name": "Jim Pillen (incumbent) Joe Kelly",
+        "name": "Jim Pillen",
         "party": "R",
         "votes": 385502,
         "percentage": 50.18,
         "winner": true
        },
        {
-        "name": "Lynne Walz Ben Steffen",
+        "name": "Lynne Walz",
         "party": "D",
         "votes": 328306,
         "percentage": 42.73,
         "winner": false
        },
        {
-        "name": "Brett Lindstrom Mike Picard",
+        "name": "Brett Lindstrom",
         "party": "O",
         "votes": 33765,
         "percentage": 4.39,
         "winner": false
        },
        {
-        "name": "Rick Beard Keenya Barnes",
+        "name": "Rick Beard",
         "party": "O",
         "votes": 20694,
         "percentage": 2.69,
@@ -50349,9 +50357,9 @@
        }
       ],
       "totalVotes": 768267,
-      "winner": "Jim Pillen (incumbent) Joe Kelly",
+      "winner": "Jim Pillen",
       "runoff": false,
-      "calledAt": "2026-11-27T23:29:48.857Z"
+      "calledAt": "2026-12-04T09:43:38.272Z"
      },
      "ratings": [
       {
@@ -52537,14 +52545,14 @@
        {
         "name": "Cory Booker",
         "party": "D",
-        "votes": 1873468,
+        "votes": 1873538,
         "percentage": 62.64,
         "winner": true
        },
        {
         "name": "Justin Murphy",
         "party": "R",
-        "votes": 1038585,
+        "votes": 1038633,
         "percentage": 34.73,
         "winner": false
        },
@@ -52558,12 +52566,12 @@
        {
         "name": "Joanne Kuniansky",
         "party": "O",
-        "votes": 28484,
+        "votes": 28485,
         "percentage": 0.95,
         "winner": false
        }
       ],
-      "totalVotes": 2990722,
+      "totalVotes": 2990841,
       "winner": "Cory Booker",
       "runoff": false,
       "calledAt": "2026-11-04T10:33:10.534Z"
