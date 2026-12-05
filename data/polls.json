@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T12:05:43.195Z",
+ "generatedAt": "2026-12-05T20:36:07.870Z",
  "electionDate": "2026-11-03",
  "source": {
   "name": "Wikipedia",
@@ -16705,26 +16705,26 @@
       {
        "name": "Fred Wellman",
        "party": "D",
-       "votes": 169477,
-       "percentage": 51.14,
+       "votes": 169791,
+       "percentage": 51.16,
        "winner": true
       },
       {
        "name": "Ann Wagner",
        "party": "R",
-       "votes": 153132,
-       "percentage": 46.21,
+       "votes": 153285,
+       "percentage": 46.19,
        "winner": false
       },
       {
        "name": "Brandon Daugherty",
        "party": "L",
-       "votes": 8782,
+       "votes": 8796,
        "percentage": 2.65,
        "winner": false
       }
      ],
-     "totalVotes": 331391,
+     "totalVotes": 331872,
      "winner": "Fred Wellman",
      "runoff": false,
      "calledAt": "2026-11-06T19:56:01.450Z"
@@ -22655,26 +22655,26 @@
       {
        "name": "Greg Landsman",
        "party": "D",
-       "votes": 180660,
-       "percentage": 54.76,
+       "votes": 181306,
+       "percentage": 54.71,
        "winner": true
       },
       {
        "name": "Eric Conroy",
        "party": "R",
-       "votes": 140362,
-       "percentage": 42.55,
+       "votes": 141155,
+       "percentage": 42.6,
        "winner": false
       },
       {
        "name": "Nathan Weise",
        "party": "L",
-       "votes": 8869,
+       "votes": 8925,
        "percentage": 2.69,
        "winner": false
       }
      ],
-     "totalVotes": 329891,
+     "totalVotes": 331386,
      "winner": "Greg Landsman",
      "runoff": false,
      "calledAt": "2026-11-30T00:23:04.342Z"
@@ -22900,19 +22900,19 @@
       {
        "name": "Brian Poindexter",
        "party": "D",
-       "votes": 180702,
-       "percentage": 54.92,
+       "votes": 183279,
+       "percentage": 54.96,
        "winner": true
       },
       {
        "name": "Max Miller",
        "party": "R",
-       "votes": 148352,
-       "percentage": 45.08,
+       "votes": 149965,
+       "percentage": 44.97,
        "winner": false
       }
      ],
-     "totalVotes": 329054,
+     "totalVotes": 333496,
      "winner": "Brian Poindexter",
      "runoff": false,
      "calledAt": "2026-11-30T00:23:04.342Z"
@@ -23045,19 +23045,19 @@
       {
        "name": "Warren Davidson",
        "party": "R",
-       "votes": 169872,
-       "percentage": 51.95,
+       "votes": 170883,
+       "percentage": 51.87,
        "winner": true
       },
       {
        "name": "Vanessa Enoch",
        "party": "D",
-       "votes": 157115,
-       "percentage": 48.05,
+       "votes": 158531,
+       "percentage": 48.13,
        "winner": false
       }
      ],
-     "totalVotes": 326987,
+     "totalVotes": 329414,
      "winner": "Warren Davidson",
      "runoff": false,
      "calledAt": "2026-11-30T00:23:04.342Z"
@@ -23229,19 +23229,19 @@
       {
        "name": "Marcy Kaptur",
        "party": "D",
-       "votes": 161763,
-       "percentage": 52.9,
+       "votes": 163253,
+       "percentage": 53.23,
        "winner": true
       },
       {
        "name": "Derek Merrin",
        "party": "R",
-       "votes": 144017,
-       "percentage": 47.1,
+       "votes": 143238,
+       "percentage": 46.71,
        "winner": false
       }
      ],
-     "totalVotes": 305780,
+     "totalVotes": 306668,
      "winner": "Marcy Kaptur",
      "runoff": false,
      "calledAt": "2026-11-30T00:23:04.342Z"
@@ -23428,26 +23428,26 @@
       {
        "name": "Kristina Knickerbocker",
        "party": "D",
-       "votes": 153431,
-       "percentage": 49.62,
+       "votes": 153660,
+       "percentage": 49.61,
        "winner": true
       },
       {
        "name": "Mike Turner",
        "party": "R",
-       "votes": 146663,
+       "votes": 146906,
        "percentage": 47.43,
        "winner": false
       },
       {
        "name": "Thomas McMasters",
        "party": "L",
-       "votes": 9127,
+       "votes": 9147,
        "percentage": 2.95,
        "winner": false
       }
      ],
-     "totalVotes": 309221,
+     "totalVotes": 309713,
      "winner": "Kristina Knickerbocker",
      "runoff": false,
      "calledAt": "2026-11-30T00:23:04.342Z"
@@ -23581,26 +23581,26 @@
       {
        "name": "Emilia Sykes",
        "party": "D",
-       "votes": 190593,
-       "percentage": 59.98,
+       "votes": 194874,
+       "percentage": 60.18,
        "winner": true
       },
       {
        "name": "Carey Coleman",
        "party": "R",
-       "votes": 122078,
-       "percentage": 38.42,
+       "votes": 123702,
+       "percentage": 38.2,
        "winner": false
       },
       {
        "name": "Sandeep Dixit",
        "party": "I",
-       "votes": 5104,
-       "percentage": 1.61,
+       "votes": 5231,
+       "percentage": 1.62,
        "winner": false
       }
      ],
-     "totalVotes": 317775,
+     "totalVotes": 323807,
      "winner": "Emilia Sykes",
      "runoff": false,
      "calledAt": "2026-11-30T00:23:04.342Z"
@@ -23794,26 +23794,26 @@
       {
        "name": "Don Leonard",
        "party": "D",
-       "votes": 153266,
-       "percentage": 52.22,
+       "votes": 153303,
+       "percentage": 52.2,
        "winner": true
       },
       {
        "name": "Mike Carey",
        "party": "R",
-       "votes": 131840,
-       "percentage": 44.92,
+       "votes": 131908,
+       "percentage": 44.91,
        "winner": false
       },
       {
        "name": "Brennan Barrington",
        "party": "L",
-       "votes": 8378,
+       "votes": 8382,
        "percentage": 2.85,
        "winner": false
       }
      ],
-     "totalVotes": 293484,
+     "totalVotes": 293694,
      "winner": "Don Leonard",
      "runoff": false,
      "calledAt": "2026-11-30T00:23:04.342Z"
@@ -36944,12 +36944,53 @@
         "votes": 4030579,
         "percentage": 48.73,
         "winner": false
+       },
+       {
+        "name": "Scott Eckhard Jewett",
+        "party": "L",
+        "votes": 37951,
+        "percentage": 0.46,
+        "winner": false
+       },
+       {
+        "name": "Frank J. Russo",
+        "party": "I",
+        "votes": 23244,
+        "percentage": 0.28,
+        "winner": false
+       },
+       {
+        "name": "Charles Burkett",
+        "party": "I",
+        "votes": 15261,
+        "percentage": 0.19,
+        "winner": false
+       },
+       {
+        "name": "Dean Ocean Abrams",
+        "party": "I",
+        "votes": 12568,
+        "percentage": 0.15,
+        "winner": false
+       },
+       {
+        "name": "Jeffrey Peter \"Dr. Jeff\" Datto",
+        "party": "I",
+        "votes": 8331,
+        "percentage": 0.1,
+        "winner": false
+       },
+       {
+        "name": "Moliere Dimanche",
+        "party": "I",
+        "votes": 7609,
+        "percentage": 0.09,
+        "winner": false
        }
       ],
-      "totalVotes": 8166534,
+      "totalVotes": 8271627,
       "winner": "Byron Donalds",
       "runoff": false,
-      "source": "infobox",
       "calledAt": "2026-11-04T06:05:40.683Z"
      },
      "ratings": [
@@ -38458,10 +38499,9 @@
         "winner": false
        }
       ],
-      "totalVotes": 4184844,
+      "totalVotes": 4185654,
       "winner": "Keisha Lance Bottoms",
       "runoff": false,
-      "source": "infobox",
       "calledAt": "2026-11-04T06:05:40.683Z"
      },
      "ratings": [
@@ -41584,7 +41624,7 @@
      "article": "2026 United States Senate election in Kansas",
      "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Kansas",
      "incumbent": {
-      "name": "Benjamin Netanyahu",
+      "name": "Roger Marshall",
       "party": "R"
      },
      "candidates": [
@@ -60563,7 +60603,7 @@
         "name": "Robert Jones",
         "party": "I",
         "votes": 9404,
-        "percentage": 0.46,
+        "percentage": 0.45,
         "winner": false
        },
        {
