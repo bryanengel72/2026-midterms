@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T20:55:38.374Z",
+ "generatedAt": "2026-12-05T12:05:43.195Z",
  "electionDate": "2026-11-03",
  "source": {
   "name": "Wikipedia",
@@ -41584,7 +41584,7 @@
      "article": "2026 United States Senate election in Kansas",
      "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Kansas",
      "incumbent": {
-      "name": "Roger Marshall",
+      "name": "Benjamin Netanyahu",
       "party": "R"
      },
      "candidates": [
@@ -55027,33 +55027,33 @@
        {
         "name": "Sherrod Brown",
         "party": "D",
-        "votes": 2336547,
-        "percentage": 50.16,
+        "votes": 2354302,
+        "percentage": 50.24,
         "winner": true
        },
        {
         "name": "Jon Husted",
         "party": "R",
-        "votes": 2094784,
-        "percentage": 45,
+        "votes": 2104029,
+        "percentage": 44.9,
         "winner": false
        },
        {
         "name": "Bill Redpath",
         "party": "L",
-        "votes": 129928,
+        "votes": 130892,
         "percentage": 2.79,
         "winner": false
        },
        {
         "name": "Greg Levy",
         "party": "I",
-        "votes": 95483,
-        "percentage": 2.05,
+        "votes": 96506,
+        "percentage": 2.06,
         "winner": false
        }
       ],
-      "totalVotes": 4656742,
+      "totalVotes": 4686101,
       "winner": "Sherrod Brown",
       "runoff": false,
       "calledAt": "2026-11-04T06:05:40.683Z"
@@ -56121,26 +56121,26 @@
        {
         "name": "Amy Acton",
         "party": "D",
-        "votes": 2441612,
-        "percentage": 52.48,
+        "votes": 2460474,
+        "percentage": 52.56,
         "winner": true
        },
        {
         "name": "Vivek Ramaswamy",
         "party": "R",
-        "votes": 2055928,
-        "percentage": 44.22,
+        "votes": 2065047,
+        "percentage": 44.11,
         "winner": false
        },
        {
         "name": "Don Kissick",
         "party": "L",
-        "votes": 153583,
+        "votes": 154560,
         "percentage": 3.3,
         "winner": false
        }
       ],
-      "totalVotes": 4651123,
+      "totalVotes": 4681598,
       "winner": "Amy Acton",
       "runoff": false,
       "calledAt": "2026-11-04T22:11:00.904Z"
