@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T20:36:07.870Z",
+ "generatedAt": "2026-12-06T20:37:38.602Z",
  "electionDate": "2026-11-03",
  "source": {
   "name": "Wikipedia",
@@ -6218,14 +6218,14 @@
        "name": "Amish Shah",
        "party": "D",
        "votes": 185813,
-       "percentage": 52.36,
+       "percentage": 52.39,
        "winner": true
       },
       {
        "name": "Jay Feely",
        "party": "R",
        "votes": 161118,
-       "percentage": 45.4,
+       "percentage": 45.43,
        "winner": false
       },
       {
@@ -6236,7 +6236,7 @@
        "winner": false
       }
      ],
-     "totalVotes": 354903,
+     "totalVotes": 354660,
      "winner": "Amish Shah",
      "runoff": false,
      "calledAt": "2026-11-06T19:28:11.049Z"
@@ -6433,14 +6433,14 @@
        "name": "Eli Crane",
        "party": "R",
        "votes": 163530,
-       "percentage": 49.58,
+       "percentage": 49.61,
        "winner": true
       },
       {
        "name": "Jonathan Nez",
        "party": "D",
        "votes": 160084,
-       "percentage": 48.53,
+       "percentage": 48.56,
        "winner": false
       },
       {
@@ -6451,7 +6451,7 @@
        "winner": false
       }
      ],
-     "totalVotes": 329857,
+     "totalVotes": 329656,
      "winner": "Eli Crane",
      "runoff": false,
      "calledAt": "2026-11-09T21:03:39.121Z"
@@ -6585,18 +6585,18 @@
        "name": "Mark Lamb",
        "party": "R",
        "votes": 167969,
-       "percentage": 51.59,
+       "percentage": 51.68,
        "winner": true
       },
       {
        "name": "Elizabeth Lee",
        "party": "D",
        "votes": 157036,
-       "percentage": 48.23,
+       "percentage": 48.32,
        "winner": false
       }
      ],
-     "totalVotes": 325574,
+     "totalVotes": 325005,
      "winner": "Mark Lamb",
      "runoff": false,
      "calledAt": "2026-11-06T19:28:11.049Z"
@@ -6769,14 +6769,14 @@
        "name": "JoAnna Mendoza",
        "party": "D",
        "votes": 190058,
-       "percentage": 52.91,
+       "percentage": 52.96,
        "winner": true
       },
       {
        "name": "Juan Ciscomani",
        "party": "R",
        "votes": 160972,
-       "percentage": 44.81,
+       "percentage": 44.85,
        "winner": false
       },
       {
@@ -6794,7 +6794,7 @@
        "winner": false
       }
      ],
-     "totalVotes": 359224,
+     "totalVotes": 358898,
      "winner": "JoAnna Mendoza",
      "runoff": false,
      "calledAt": "2026-11-06T19:28:11.049Z"
@@ -6928,18 +6928,18 @@
        "name": "Abraham Hamadeh",
        "party": "R",
        "votes": 147023,
-       "percentage": 51.08,
+       "percentage": 51.19,
        "winner": true
       },
       {
        "name": "Bernadette Greene-Placentia",
        "party": "D",
        "votes": 140203,
-       "percentage": 48.71,
+       "percentage": 48.81,
        "winner": false
       }
      ],
-     "totalVotes": 287827,
+     "totalVotes": 287226,
      "winner": "Abraham Hamadeh",
      "runoff": false,
      "calledAt": "2026-11-06T19:28:11.049Z"
