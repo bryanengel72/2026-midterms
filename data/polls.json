@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T20:37:38.602Z",
+ "generatedAt": "2026-12-07T13:39:13.034Z",
  "electionDate": "2026-11-03",
  "source": {
   "name": "Wikipedia",
@@ -19437,25 +19437,36 @@
      "candidates": [
       {
        "name": "Nick LaLota",
-       "party": "R",
+       "party": "O",
        "votes": 152546,
-       "percentage": 51.1,
-       "winner": true
+       "percentage": 50,
+       "winner": false
       },
       {
        "name": "Chris Gallant",
        "party": "D",
        "votes": 145869,
-       "percentage": 48.9,
+       "percentage": 47.8,
+       "winner": false
+      },
+      {
+       "name": "Nick LaLota",
+       "party": "R",
+       "votes": 133087,
+       "percentage": 43.6,
+       "winner": false
+      },
+      {
+       "name": "Nick LaLota",
+       "party": "O",
+       "votes": 19459,
+       "percentage": 6.4,
        "winner": false
       }
      ],
-     "totalVotes": 298415,
-     "winner": "Nick LaLota",
-     "runoff": false,
-     "source": "infobox",
-     "reporting": 97,
-     "calledAt": "2026-11-06T11:00:06.830Z"
+     "totalVotes": 305280,
+     "winner": null,
+     "runoff": false
     },
     "headline": {
      "basis": "latest-poll",
@@ -19584,25 +19595,50 @@
      "candidates": [
       {
        "name": "Andrew Garbarino",
+       "party": "O",
+       "votes": 124271,
+       "percentage": 49.7,
+       "winner": false
+      },
+      {
+       "name": "Patrick Halpin",
+       "party": "O",
+       "votes": 118680,
+       "percentage": 47.4,
+       "winner": false
+      },
+      {
+       "name": "Andrew Garbarino",
        "party": "R",
-       "votes": 128287,
-       "percentage": 51.6,
-       "winner": true
+       "votes": 111173,
+       "percentage": 43.5,
+       "winner": false
       },
       {
        "name": "Patrick Halpin",
        "party": "D",
-       "votes": 120371,
-       "percentage": 48.4,
+       "votes": 111173,
+       "percentage": 44.4,
+       "winner": false
+      },
+      {
+       "name": "Andrew Garbarino",
+       "party": "O",
+       "votes": 15457,
+       "percentage": 6.2,
+       "winner": false
+      },
+      {
+       "name": "Patrick Halpin",
+       "party": "O",
+       "votes": 7507,
+       "percentage": 3,
        "winner": false
       }
      ],
-     "totalVotes": 248658,
-     "winner": "Andrew Garbarino",
-     "runoff": false,
-     "source": "infobox",
-     "reporting": 97,
-     "calledAt": "2026-11-06T11:00:06.830Z"
+     "totalVotes": 250205,
+     "winner": null,
+     "runoff": false
     },
     "headline": null,
     "latestPoll": null
@@ -19723,24 +19759,35 @@
       {
        "name": "Tom Suozzi",
        "party": "D",
-       "votes": 150830,
-       "percentage": 54.8,
-       "winner": true
+       "votes": 141870,
+       "percentage": 53.9,
+       "winner": false
+      },
+      {
+       "name": "Mike LiPetri",
+       "party": "O",
+       "votes": 115330,
+       "percentage": 43.8,
+       "winner": false
       },
       {
        "name": "Mike LiPetri",
        "party": "R",
-       "votes": 123093,
-       "percentage": 44.9,
+       "votes": 106411,
+       "percentage": 40.4,
+       "winner": false
+      },
+      {
+       "name": "Mike LiPetri",
+       "party": "O",
+       "votes": 8919,
+       "percentage": 3.4,
        "winner": false
       }
      ],
-     "totalVotes": 273923,
-     "winner": "Tom Suozzi",
-     "runoff": false,
-     "source": "infobox",
-     "reporting": 97,
-     "calledAt": "2026-11-06T11:00:06.830Z"
+     "totalVotes": 263411,
+     "winner": null,
+     "runoff": false
     },
     "headline": null,
     "latestPoll": null
@@ -19861,24 +19908,42 @@
       {
        "name": "Laura Gillen",
        "party": "D",
-       "votes": 163834,
-       "percentage": 56.2,
-       "winner": true
+       "votes": 146755,
+       "percentage": 55.3,
+       "winner": false
+      },
+      {
+       "name": "Jeanine Driscoll",
+       "party": "O",
+       "votes": 111878,
+       "percentage": 42.2,
+       "winner": false
       },
       {
        "name": "Jeanine Driscoll",
        "party": "R",
-       "votes": 126049,
-       "percentage": 43.5,
+       "votes": 103359,
+       "percentage": 39,
+       "winner": false
+      },
+      {
+       "name": "Jeanine Driscoll",
+       "party": "O",
+       "votes": 8519,
+       "percentage": 3.2,
+       "winner": false
+      },
+      {
+       "name": "Blay Tarnoff",
+       "party": "L",
+       "votes": 637,
+       "percentage": 0.2,
        "winner": false
       }
      ],
-     "totalVotes": 289883,
-     "winner": "Laura Gillen",
-     "runoff": false,
-     "source": "infobox",
-     "reporting": 98,
-     "calledAt": "2026-11-06T11:00:06.830Z"
+     "totalVotes": 265169,
+     "winner": null,
+     "runoff": false
     },
     "headline": null,
     "latestPoll": null
