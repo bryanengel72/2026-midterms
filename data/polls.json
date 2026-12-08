@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T13:39:13.034Z",
+ "generatedAt": "2026-12-08T04:26:22.062Z",
  "electionDate": "2026-11-03",
  "source": {
   "name": "Wikipedia",
@@ -63546,21 +63546,6 @@
        "undecided": 4
       },
       {
-       "pollster": "SoCal Strategies (R)",
-       "dates": "September 12–13, 2026",
-       "start": "2026-09-12",
-       "end": "2026-09-13",
-       "sample": 649,
-       "population": "LV",
-       "moe": null,
-       "values": {
-        "Greg Abbott": 52,
-        "Gina Hinojosa": 44
-       },
-       "other": null,
-       "undecided": 3
-      },
-      {
        "pollster": "ReconMR/Siena University",
        "dates": "September 8–11, 2026",
        "start": "2026-09-08",
@@ -63788,21 +63773,6 @@
        },
        "other": null,
        "undecided": 5
-      },
-      {
-       "pollster": "SoCal Strategies(R)",
-       "dates": "June 21, 2026",
-       "start": "2026-06-21",
-       "end": "2026-06-21",
-       "sample": 800,
-       "population": "LV",
-       "moe": null,
-       "values": {
-        "Greg Abbott": 54,
-        "Gina Hinojosa": 42
-       },
-       "other": null,
-       "undecided": 4
       },
       {
        "pollster": "University of Texas/Texas Politics Project",
