@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T04:26:22.062Z",
+ "generatedAt": "2026-12-09T05:52:23.156Z",
  "electionDate": "2026-11-03",
  "source": {
   "name": "Wikipedia",
@@ -24670,19 +24670,19 @@
       {
        "name": "Bob Brooks",
        "party": "D",
-       "votes": 167629,
+       "votes": 166667,
        "percentage": 56.29,
        "winner": true
       },
       {
        "name": "Ryan Mackenzie",
        "party": "R",
-       "votes": 129765,
+       "votes": 129432,
        "percentage": 43.71,
        "winner": false
       }
      ],
-     "totalVotes": 297394,
+     "totalVotes": 296099,
      "winner": "Bob Brooks",
      "runoff": false,
      "calledAt": "2026-11-30T22:40:23.709Z"
@@ -26780,19 +26780,19 @@
       {
        "name": "Steve Toth",
        "party": "R",
-       "votes": 144748,
-       "percentage": 50.98,
+       "votes": 145012,
+       "percentage": 50.95,
        "winner": true
       },
       {
        "name": "Shaun Finnie",
        "party": "D",
-       "votes": 139167,
-       "percentage": 49.02,
+       "votes": 139590,
+       "percentage": 49.05,
        "winner": false
       }
      ],
-     "totalVotes": 283915,
+     "totalVotes": 284602,
      "winner": "Steve Toth",
      "runoff": false,
      "calledAt": "2026-11-06T03:19:09.820Z"
@@ -26925,19 +26925,19 @@
       {
        "name": "Lance Gooden",
        "party": "R",
-       "votes": 130278,
+       "votes": 130599,
        "percentage": 51.47,
        "winner": true
       },
       {
        "name": "Chelsey Hockett",
        "party": "D",
-       "votes": 122855,
+       "votes": 123155,
        "percentage": 48.53,
        "winner": false
       }
      ],
-     "totalVotes": 253133,
+     "totalVotes": 253754,
      "winner": "Lance Gooden",
      "runoff": false,
      "calledAt": "2026-11-06T03:19:09.820Z"
@@ -27109,19 +27109,19 @@
       {
        "name": "Leticia Gutierrez",
        "party": "D",
-       "votes": 98079,
+       "votes": 98283,
        "percentage": 57.55,
        "winner": true
       },
       {
        "name": "Alex Mealer",
        "party": "R",
-       "votes": 72340,
+       "votes": 72489,
        "percentage": 42.45,
        "winner": false
       }
      ],
-     "totalVotes": 170419,
+     "totalVotes": 170772,
      "winner": "Leticia Gutierrez",
      "runoff": false,
      "calledAt": "2026-11-30T22:40:23.709Z"
@@ -27272,19 +27272,19 @@
       {
        "name": "Chris Gober",
        "party": "R",
-       "votes": 161425,
-       "percentage": 53.76,
+       "votes": 161776,
+       "percentage": 53.7,
        "winner": true
       },
       {
        "name": "Caitlin Rourk",
        "party": "D",
-       "votes": 138832,
-       "percentage": 46.24,
+       "votes": 139457,
+       "percentage": 46.3,
        "winner": false
       }
      ],
-     "totalVotes": 300257,
+     "totalVotes": 301233,
      "winner": "Chris Gober",
      "runoff": false,
      "calledAt": "2026-11-07T04:43:07.658Z"
@@ -27510,19 +27510,19 @@
       {
        "name": "Bobby Pulido",
        "party": "D",
-       "votes": 126204,
-       "percentage": 62.32,
+       "votes": 126505,
+       "percentage": 62.33,
        "winner": true
       },
       {
        "name": "Monica De La Cruz",
        "party": "R",
-       "votes": 76305,
-       "percentage": 37.68,
+       "votes": 76469,
+       "percentage": 37.67,
        "winner": false
       }
      ],
-     "totalVotes": 202509,
+     "totalVotes": 202974,
      "winner": "Bobby Pulido",
      "runoff": false,
      "calledAt": "2026-11-05T23:43:54.294Z"
@@ -27655,19 +27655,19 @@
       {
        "name": "Pete Sessions",
        "party": "R",
-       "votes": 143523,
-       "percentage": 53.55,
+       "votes": 144169,
+       "percentage": 53.58,
        "winner": true
       },
       {
        "name": "Casey Shepard",
        "party": "D",
-       "votes": 124480,
-       "percentage": 46.45,
+       "votes": 124901,
+       "percentage": 46.42,
        "winner": false
       }
      ],
-     "totalVotes": 268003,
+     "totalVotes": 269070,
      "winner": "Pete Sessions",
      "runoff": false,
      "calledAt": "2026-11-14T18:11:37.956Z"
@@ -27791,19 +27791,19 @@
       {
        "name": "Mark Teixeira",
        "party": "R",
-       "votes": 194394,
-       "percentage": 54.53,
+       "votes": 196330,
+       "percentage": 54.51,
        "winner": true
       },
       {
        "name": "Kristin Hook",
        "party": "D",
-       "votes": 162119,
-       "percentage": 45.47,
+       "votes": 163814,
+       "percentage": 45.49,
        "winner": false
       }
      ],
-     "totalVotes": 356513,
+     "totalVotes": 360144,
      "winner": "Mark Teixeira",
      "runoff": false,
      "calledAt": "2026-11-05T23:43:54.294Z"
@@ -27927,19 +27927,19 @@
       {
        "name": "Trever Nehls",
        "party": "R",
-       "votes": 150166,
-       "percentage": 51.82,
+       "votes": 150579,
+       "percentage": 51.79,
        "winner": true
       },
       {
        "name": "Marquette Greene-Scott",
        "party": "D",
-       "votes": 139611,
-       "percentage": 48.18,
+       "votes": 140154,
+       "percentage": 48.21,
        "winner": false
       }
      ],
-     "totalVotes": 289777,
+     "totalVotes": 290733,
      "winner": "Trever Nehls",
      "runoff": false,
      "calledAt": "2026-11-06T00:58:54.005Z"
@@ -28096,26 +28096,26 @@
       {
        "name": "Katy Padilla Stout",
        "party": "D",
-       "votes": 142116,
-       "percentage": 52.14,
+       "votes": 143381,
+       "percentage": 52.19,
        "winner": true
       },
       {
        "name": "Brandon Herrera",
        "party": "R",
-       "votes": 119822,
-       "percentage": 43.96,
+       "votes": 120691,
+       "percentage": 43.93,
        "winner": false
       },
       {
        "name": "Ben Mendoza",
        "party": "I",
-       "votes": 10615,
-       "percentage": 3.89,
+       "votes": 10671,
+       "percentage": 3.88,
        "winner": false
       }
      ],
-     "totalVotes": 272553,
+     "totalVotes": 274743,
      "winner": "Katy Padilla Stout",
      "runoff": false,
      "calledAt": "2026-11-04T14:51:41.043Z"
@@ -28248,19 +28248,19 @@
       {
        "name": "Beth Van Duyne",
        "party": "R",
-       "votes": 171751,
-       "percentage": 53.43,
+       "votes": 172011,
+       "percentage": 53.4,
        "winner": true
       },
       {
        "name": "Kevin Burge",
        "party": "D",
-       "votes": 149697,
-       "percentage": 46.57,
+       "votes": 150125,
+       "percentage": 46.6,
        "winner": false
       }
      ],
-     "totalVotes": 321448,
+     "totalVotes": 322136,
      "winner": "Beth Van Duyne",
      "runoff": false,
      "calledAt": "2026-11-14T18:11:37.956Z"
@@ -28384,26 +28384,26 @@
       {
        "name": "Michael Cloud",
        "party": "R",
-       "votes": 144471,
-       "percentage": 51.15,
+       "votes": 145284,
+       "percentage": 51.14,
        "winner": true
       },
       {
        "name": "Tanya Lloyd",
        "party": "D",
-       "votes": 137928,
-       "percentage": 48.84,
+       "votes": 138761,
+       "percentage": 48.85,
        "winner": false
       },
       {
        "name": "Wayne Raasch",
        "party": "O",
-       "votes": 22,
+       "votes": 24,
        "percentage": 0.01,
        "winner": false
       }
      ],
-     "totalVotes": 282421,
+     "totalVotes": 284069,
      "winner": "Michael Cloud",
      "runoff": false,
      "calledAt": "2026-11-16T19:40:22.988Z"
@@ -28575,26 +28575,26 @@
       {
        "name": "Henry Cuellar",
        "party": "D",
-       "votes": 113315,
+       "votes": 113630,
        "percentage": 65.76,
        "winner": true
       },
       {
        "name": "Tano Tijerina",
        "party": "R",
-       "votes": 51065,
-       "percentage": 29.64,
+       "votes": 51197,
+       "percentage": 29.63,
        "winner": false
       },
       {
        "name": "Marlón Durán",
        "party": "G",
-       "votes": 7932,
-       "percentage": 4.6,
+       "votes": 7962,
+       "percentage": 4.61,
        "winner": false
       }
      ],
-     "totalVotes": 172312,
+     "totalVotes": 172789,
      "winner": "Henry Cuellar",
      "runoff": false,
      "calledAt": "2026-11-16T19:40:22.988Z"
@@ -28727,26 +28727,26 @@
       {
        "name": "John Carter",
        "party": "R",
-       "votes": 164012,
-       "percentage": 53.78,
+       "votes": 164538,
+       "percentage": 53.76,
        "winner": true
       },
       {
        "name": "Justin Early",
        "party": "D",
-       "votes": 136734,
-       "percentage": 44.83,
+       "votes": 137294,
+       "percentage": 44.86,
        "winner": false
       },
       {
        "name": "Greg Stoker",
        "party": "G",
-       "votes": 4227,
+       "votes": 4241,
        "percentage": 1.39,
        "winner": false
       }
      ],
-     "totalVotes": 304973,
+     "totalVotes": 306073,
      "winner": "John Carter",
      "runoff": false,
      "calledAt": "2026-11-17T16:07:44.818Z"
@@ -28870,19 +28870,19 @@
       {
        "name": "Jace Yarbrough",
        "party": "R",
-       "votes": 142877,
-       "percentage": 51.46,
+       "votes": 143098,
+       "percentage": 51.44,
        "winner": true
       },
       {
        "name": "Dan Barrios",
        "party": "D",
-       "votes": 134792,
-       "percentage": 48.54,
+       "votes": 135099,
+       "percentage": 48.56,
        "winner": false
       }
      ],
-     "totalVotes": 277669,
+     "totalVotes": 278197,
      "winner": "Jace Yarbrough",
      "runoff": false,
      "calledAt": "2026-11-17T16:07:44.818Z"
@@ -29069,33 +29069,33 @@
       {
        "name": "Vicente Gonzalez",
        "party": "D",
-       "votes": 112667,
-       "percentage": 55.6,
+       "votes": 113043,
+       "percentage": 55.61,
        "winner": true
       },
       {
        "name": "Eric Flores",
        "party": "R",
-       "votes": 80572,
-       "percentage": 39.76,
+       "votes": 80813,
+       "percentage": 39.75,
        "winner": false
       },
       {
        "name": "Eddie Espinoza",
        "party": "G",
-       "votes": 4740,
+       "votes": 4750,
        "percentage": 2.34,
        "winner": false
       },
       {
        "name": "Chris Royal",
        "party": "L",
-       "votes": 4666,
+       "votes": 4675,
        "percentage": 2.3,
        "winner": false
       }
      ],
-     "totalVotes": 202645,
+     "totalVotes": 203281,
      "winner": "Vicente Gonzalez",
      "runoff": false,
      "calledAt": "2026-11-17T16:07:44.818Z"
@@ -29291,19 +29291,19 @@
       {
        "name": "Johnny Garcia",
        "party": "D",
-       "votes": 139984,
-       "percentage": 55.43,
+       "votes": 141356,
+       "percentage": 55.49,
        "winner": true
       },
       {
        "name": "Carlos De La Cruz",
        "party": "R",
-       "votes": 112574,
-       "percentage": 44.57,
+       "votes": 113381,
+       "percentage": 44.51,
        "winner": false
       }
      ],
-     "totalVotes": 252558,
+     "totalVotes": 254737,
      "winner": "Johnny Garcia",
      "runoff": false,
      "calledAt": "2026-11-17T16:07:44.818Z"
@@ -29436,26 +29436,26 @@
       {
        "name": "Jon Bonck",
        "party": "R",
-       "votes": 157261,
-       "percentage": 51.54,
+       "votes": 157590,
+       "percentage": 51.52,
        "winner": true
       },
       {
        "name": "Melissa McDonough",
        "party": "D",
-       "votes": 144397,
-       "percentage": 47.33,
+       "votes": 144833,
+       "percentage": 47.35,
        "winner": false
       },
       {
        "name": "Alex McMenemy",
        "party": "G",
-       "votes": 3443,
+       "votes": 3455,
        "percentage": 1.13,
        "winner": false
       }
      ],
-     "totalVotes": 305101,
+     "totalVotes": 305878,
      "winner": "Jon Bonck",
      "runoff": false,
      "calledAt": "2026-11-17T16:07:44.818Z"
@@ -42729,7 +42729,7 @@
        {
         "name": "Andy Barr",
         "party": "R",
-        "votes": 784869,
+        "votes": 784870,
         "percentage": 54.99,
         "winner": true
        },
@@ -42744,11 +42744,11 @@
         "name": "Christopher Campbell",
         "party": "O",
         "votes": 29892,
-        "percentage": 2.09,
+        "percentage": 2.1,
         "winner": false
        }
       ],
-      "totalVotes": 1427276,
+      "totalVotes": 1427380,
       "winner": "Andy Barr",
       "runoff": false,
       "calledAt": "2026-11-04T06:05:40.683Z"
@@ -47088,6 +47088,48 @@
         "party": "G",
         "votes": 17624,
         "percentage": 0.37,
+        "winner": false
+       },
+       {
+        "name": "Kimberly Ruby-Ann Thomas",
+        "party": "I",
+        "votes": 24,
+        "percentage": 0,
+        "winner": false
+       },
+       {
+        "name": "Evan Sebastian Space",
+        "party": "I",
+        "votes": 13,
+        "percentage": 0,
+        "winner": false
+       },
+       {
+        "name": "Cecelia Lea Adkins",
+        "party": "I",
+        "votes": 2,
+        "percentage": 0,
+        "winner": false
+       },
+       {
+        "name": "Joseph Michael Hunt",
+        "party": "I",
+        "votes": 2,
+        "percentage": 0,
+        "winner": false
+       },
+       {
+        "name": "William James Stahl",
+        "party": "I",
+        "votes": 2,
+        "percentage": 0,
+        "winner": false
+       },
+       {
+        "name": "Justin Paul Blackburn",
+        "party": "I",
+        "votes": 1,
+        "percentage": 0,
         "winner": false
        }
       ],
@@ -53334,15 +53376,15 @@
        {
         "name": "Kathy Hochul",
         "party": "O",
-        "votes": 3673133,
-        "percentage": 59.77,
+        "votes": 3765403,
+        "percentage": 60.15,
         "winner": true
        },
        {
         "name": "Bruce Blakeman",
         "party": "O",
-        "votes": 2458935,
-        "percentage": 40.01,
+        "votes": 2481823,
+        "percentage": 39.64,
         "winner": false
        },
        {
@@ -53381,7 +53423,7 @@
         "winner": false
        }
       ],
-      "totalVotes": 6145042,
+      "totalVotes": 6260408,
       "winner": "Kathy Hochul",
       "runoff": false,
       "calledAt": "2026-11-07T18:31:35.884Z"
@@ -57989,26 +58031,26 @@
        {
         "name": "Josh Shapiro",
         "party": "D",
-        "votes": 3040772,
-        "percentage": 60.57,
+        "votes": 3039839,
+        "percentage": 60.56,
         "winner": true
        },
        {
         "name": "Stacy Garrity",
         "party": "R",
-        "votes": 1914618,
+        "votes": 1914502,
         "percentage": 38.14,
         "winner": false
        },
        {
         "name": "Ken Krawchuk",
         "party": "L",
-        "votes": 65021,
-        "percentage": 1.29,
+        "votes": 64994,
+        "percentage": 1.3,
         "winner": false
        }
       ],
-      "totalVotes": 5020411,
+      "totalVotes": 5019335,
       "winner": "Josh Shapiro",
       "runoff": false,
       "calledAt": "2026-11-04T14:51:41.043Z"
@@ -61258,26 +61300,26 @@
        {
         "name": "James Talarico",
         "party": "D",
-        "votes": 5447080,
-        "percentage": 55.06,
+        "votes": 5469631,
+        "percentage": 55.08,
         "winner": true
        },
        {
         "name": "Ken Paxton",
         "party": "R",
-        "votes": 4250704,
-        "percentage": 42.97,
+        "votes": 4264317,
+        "percentage": 42.94,
         "winner": false
        },
        {
         "name": "Ted Brown",
         "party": "L",
-        "votes": 190293,
+        "votes": 190985,
         "percentage": 1.92,
         "winner": false
        }
       ],
-      "totalVotes": 9893189,
+      "totalVotes": 9930553,
       "winner": "James Talarico",
       "runoff": false,
       "calledAt": "2026-11-04T06:05:40.683Z"
@@ -62790,26 +62832,26 @@
        {
         "name": "Gina Hinojosa",
         "party": "D",
-        "votes": 5232690,
-        "percentage": 52.82,
+        "votes": 5253023,
+        "percentage": 52.81,
         "winner": true
        },
        {
         "name": "Greg Abbott",
         "party": "R",
-        "votes": 4525990,
-        "percentage": 45.68,
+        "votes": 4540462,
+        "percentage": 45.65,
         "winner": false
        },
        {
         "name": "Pat Dixon",
         "party": "L",
-        "votes": 148140,
-        "percentage": 1.5,
+        "votes": 148618,
+        "percentage": 1.49,
         "winner": false
        }
       ],
-      "totalVotes": 9910807,
+      "totalVotes": 9946696,
       "winner": "Gina Hinojosa",
       "runoff": false,
       "calledAt": "2026-11-04T06:05:40.683Z"
