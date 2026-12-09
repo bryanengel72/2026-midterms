@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T05:52:23.156Z",
+ "generatedAt": "2026-12-09T21:12:10.680Z",
  "electionDate": "2026-11-03",
  "source": {
   "name": "Wikipedia",
@@ -14372,7 +14372,7 @@
        "name": "Ralph Alvarado",
        "party": "R",
        "votes": 114030,
-       "percentage": 43.27,
+       "percentage": 43.26,
        "winner": false
       },
       {
@@ -14390,7 +14390,7 @@
        "winner": false
       }
      ],
-     "totalVotes": 263561,
+     "totalVotes": 263562,
      "winner": "Zach Dembo",
      "runoff": false,
      "calledAt": "2026-11-04T06:05:40.683Z"
@@ -42744,7 +42744,7 @@
         "name": "Christopher Campbell",
         "party": "O",
         "votes": 29892,
-        "percentage": 2.1,
+        "percentage": 2.09,
         "winner": false
        }
       ],
