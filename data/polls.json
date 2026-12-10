@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T21:12:10.680Z",
+ "generatedAt": "2026-12-10T09:44:54.029Z",
  "electionDate": "2026-11-03",
  "source": {
   "name": "Wikipedia",
@@ -48594,7 +48594,7 @@
         "name": "Amy Klobuchar",
         "party": "D",
         "votes": 1570672,
-        "percentage": 55.48,
+        "percentage": 55.47,
         "winner": true
        },
        {
