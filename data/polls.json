@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T05:55:51.364Z",
+ "generatedAt": "2026-12-11T23:39:09.563Z",
  "electionDate": "2026-11-03",
  "source": {
   "name": "Wikipedia",
@@ -14949,7 +14949,7 @@
        "name": "Jack Bergman",
        "party": "R",
        "votes": 217741,
-       "percentage": 53.78,
+       "percentage": 53.77,
        "winner": true
       },
       {
@@ -15132,7 +15132,7 @@
       },
       {
        "name": "Joe Jock",
-       "party": "I",
+       "party": "G",
        "votes": 5344,
        "percentage": 1.44,
        "winner": false
@@ -20145,24 +20145,50 @@
      "candidates": [
       {
        "name": "Cait Conley",
-       "party": "D",
-       "votes": 168215,
-       "percentage": 53,
+       "party": "O",
+       "votes": 168457,
+       "percentage": 53.03,
        "winner": true
+      },
+      {
+       "name": "Cait Conley",
+       "party": "D",
+       "votes": 155386,
+       "percentage": 48.92,
+       "winner": false
+      },
+      {
+       "name": "Mike Lawler",
+       "party": "O",
+       "votes": 148867,
+       "percentage": 46.86,
+       "winner": false
       },
       {
        "name": "Mike Lawler",
        "party": "R",
-       "votes": 148717,
-       "percentage": 46.9,
+       "votes": 135740,
+       "percentage": 42.73,
+       "winner": false
+      },
+      {
+       "name": "Mike Lawler",
+       "party": "O",
+       "votes": 13127,
+       "percentage": 4.13,
+       "winner": false
+      },
+      {
+       "name": "Cait Conley",
+       "party": "O",
+       "votes": 13071,
+       "percentage": 4.11,
        "winner": false
       }
      ],
-     "totalVotes": 316932,
+     "totalVotes": 317658,
      "winner": "Cait Conley",
      "runoff": false,
-     "source": "infobox",
-     "reporting": 95,
      "calledAt": "2026-11-06T11:00:06.830Z"
     },
     "headline": {
@@ -20292,24 +20318,50 @@
      "candidates": [
       {
        "name": "Josh Riley",
-       "party": "D",
-       "votes": 170125,
-       "percentage": 57.5,
+       "party": "O",
+       "votes": 174668,
+       "percentage": 57.86,
        "winner": true
+      },
+      {
+       "name": "Josh Riley",
+       "party": "D",
+       "votes": 149984,
+       "percentage": 49.68,
+       "winner": false
+      },
+      {
+       "name": "Peter Oberacker",
+       "party": "O",
+       "votes": 126868,
+       "percentage": 42.02,
+       "winner": false
       },
       {
        "name": "Peter Oberacker",
        "party": "R",
-       "votes": 125619,
-       "percentage": 42.4,
+       "votes": 112520,
+       "percentage": 37.27,
+       "winner": false
+      },
+      {
+       "name": "Josh Riley",
+       "party": "O",
+       "votes": 24684,
+       "percentage": 8.18,
+       "winner": false
+      },
+      {
+       "name": "Peter Oberacker",
+       "party": "O",
+       "votes": 14348,
+       "percentage": 4.75,
        "winner": false
       }
      ],
-     "totalVotes": 295744,
+     "totalVotes": 301877,
      "winner": "Josh Riley",
      "runoff": false,
-     "source": "infobox",
-     "reporting": 97,
      "calledAt": "2026-11-04T17:06:40.533Z"
     },
     "headline": null,
@@ -20432,24 +20484,36 @@
      "candidates": [
       {
        "name": "Anthony Constantino",
-       "party": "R",
-       "votes": 141645,
-       "percentage": 50.6,
+       "party": "O",
+       "votes": 142858,
+       "percentage": 50.56,
        "winner": true
+      },
+      {
+       "name": "Anthony Constantino",
+       "party": "R",
+       "votes": 141245,
+       "percentage": 49.99,
+       "winner": false
       },
       {
        "name": "Blake Gendebien",
        "party": "D",
-       "votes": 137370,
-       "percentage": 49.1,
+       "votes": 139002,
+       "percentage": 49.19,
+       "winner": false
+      },
+      {
+       "name": "Anthony Constantino",
+       "party": "O",
+       "votes": 1613,
+       "percentage": 0.57,
        "winner": false
       }
      ],
-     "totalVotes": 279015,
+     "totalVotes": 282573,
      "winner": "Anthony Constantino",
      "runoff": false,
-     "source": "infobox",
-     "reporting": 97,
      "calledAt": "2026-11-06T19:41:01.622Z"
     },
     "headline": null,
@@ -20603,24 +20667,50 @@
      "candidates": [
       {
        "name": "Nick Langworthy",
-       "party": "R",
-       "votes": 184218,
-       "percentage": 60.1,
+       "party": "O",
+       "votes": 184841,
+       "percentage": 60.05,
        "winner": true
+      },
+      {
+       "name": "Nick Langworthy",
+       "party": "R",
+       "votes": 158302,
+       "percentage": 51.43,
+       "winner": false
+      },
+      {
+       "name": "Aaron Gies",
+       "party": "O",
+       "votes": 122796,
+       "percentage": 39.89,
+       "winner": false
       },
       {
        "name": "Aaron Gies",
        "party": "D",
-       "votes": 122150,
-       "percentage": 39.9,
+       "votes": 111280,
+       "percentage": 36.15,
+       "winner": false
+      },
+      {
+       "name": "Nick Langworthy",
+       "party": "O",
+       "votes": 26539,
+       "percentage": 8.62,
+       "winner": false
+      },
+      {
+       "name": "Aaron Gies",
+       "party": "O",
+       "votes": 11516,
+       "percentage": 3.74,
        "winner": false
       }
      ],
-     "totalVotes": 306368,
+     "totalVotes": 307791,
      "winner": "Nick Langworthy",
      "runoff": false,
-     "source": "infobox",
-     "reporting": 98,
      "calledAt": "2026-11-04T17:06:40.533Z"
     },
     "headline": {
@@ -34698,7 +34788,7 @@
        {
         "name": "Xavier Becerra",
         "party": "D",
-        "votes": 8746865,
+        "votes": 8746867,
         "percentage": 65.66,
         "winner": true
        },
@@ -34710,7 +34800,7 @@
         "winner": false
        }
       ],
-      "totalVotes": 13321284,
+      "totalVotes": 13321286,
       "winner": "Xavier Becerra",
       "runoff": false,
       "calledAt": "2026-11-04T14:51:41.043Z"
@@ -53402,8 +53492,15 @@
         "name": "Kathy Hochul",
         "party": "O",
         "votes": 3795641,
-        "percentage": 60.17,
+        "percentage": 60.16,
         "winner": true
+       },
+       {
+        "name": "Kathy Hochul",
+        "party": "D",
+        "votes": 3403171,
+        "percentage": 53.94,
+        "winner": false
        },
        {
         "name": "Bruce Blakeman",
@@ -53413,38 +53510,31 @@
         "winner": false
        },
        {
-        "name": "Kathy Hochul",
-        "party": "D",
-        "votes": null,
-        "percentage": null,
-        "winner": false
-       },
-       {
-        "name": "Kathy Hochul",
-        "party": "O",
-        "votes": null,
-        "percentage": null,
-        "winner": false
-       },
-       {
         "name": "Bruce Blakeman",
         "party": "R",
-        "votes": null,
-        "percentage": null,
+        "votes": 2216076,
+        "percentage": 35.13,
+        "winner": false
+       },
+       {
+        "name": "Kathy Hochul",
+        "party": "O",
+        "votes": 392470,
+        "percentage": 6.22,
         "winner": false
        },
        {
         "name": "Bruce Blakeman",
         "party": "O",
-        "votes": null,
-        "percentage": null,
+        "votes": 241298,
+        "percentage": 3.82,
         "winner": false
        },
        {
         "name": "Bruce Blakeman",
         "party": "O",
-        "votes": null,
-        "percentage": null,
+        "votes": 42347,
+        "percentage": 0.67,
         "winner": false
        }
       ],
