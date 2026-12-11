@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T09:44:54.029Z",
+ "generatedAt": "2026-12-11T05:55:51.364Z",
  "electionDate": "2026-11-03",
  "source": {
   "name": "Wikipedia",
@@ -19438,35 +19438,36 @@
       {
        "name": "Nick LaLota",
        "party": "O",
-       "votes": 152546,
-       "percentage": 50,
-       "winner": false
+       "votes": 155973,
+       "percentage": 50.63,
+       "winner": true
       },
       {
        "name": "Chris Gallant",
        "party": "D",
-       "votes": 145869,
-       "percentage": 47.8,
+       "votes": 151945,
+       "percentage": 49.32,
        "winner": false
       },
       {
        "name": "Nick LaLota",
        "party": "R",
-       "votes": 133087,
-       "percentage": 43.6,
+       "votes": 136100,
+       "percentage": 44.18,
        "winner": false
       },
       {
        "name": "Nick LaLota",
        "party": "O",
-       "votes": 19459,
-       "percentage": 6.4,
+       "votes": 19873,
+       "percentage": 6.45,
        "winner": false
       }
      ],
-     "totalVotes": 305280,
-     "winner": null,
-     "runoff": false
+     "totalVotes": 308062,
+     "winner": "Nick LaLota",
+     "runoff": false,
+     "calledAt": "2026-12-11T05:55:51.364Z"
     },
     "headline": {
      "basis": "latest-poll",
@@ -19596,49 +19597,50 @@
       {
        "name": "Andrew Garbarino",
        "party": "O",
-       "votes": 124271,
-       "percentage": 49.7,
-       "winner": false
+       "votes": 130371,
+       "percentage": 51.14,
+       "winner": true
       },
       {
        "name": "Patrick Halpin",
        "party": "O",
-       "votes": 118680,
-       "percentage": 47.4,
-       "winner": false
-      },
-      {
-       "name": "Andrew Garbarino",
-       "party": "R",
-       "votes": 111173,
-       "percentage": 43.5,
+       "votes": 124382,
+       "percentage": 48.79,
        "winner": false
       },
       {
        "name": "Patrick Halpin",
        "party": "D",
-       "votes": 111173,
-       "percentage": 44.4,
+       "votes": 116501,
+       "percentage": 45.7,
+       "winner": false
+      },
+      {
+       "name": "Andrew Garbarino",
+       "party": "R",
+       "votes": 114331,
+       "percentage": 44.85,
        "winner": false
       },
       {
        "name": "Andrew Garbarino",
        "party": "O",
-       "votes": 15457,
-       "percentage": 6.2,
+       "votes": 16040,
+       "percentage": 6.29,
        "winner": false
       },
       {
        "name": "Patrick Halpin",
        "party": "O",
-       "votes": 7507,
-       "percentage": 3,
+       "votes": 7881,
+       "percentage": 3.09,
        "winner": false
       }
      ],
-     "totalVotes": 250205,
-     "winner": null,
-     "runoff": false
+     "totalVotes": 254930,
+     "winner": "Andrew Garbarino",
+     "runoff": false,
+     "calledAt": "2026-12-11T05:55:51.364Z"
     },
     "headline": null,
     "latestPoll": null
@@ -19759,35 +19761,36 @@
       {
        "name": "Tom Suozzi",
        "party": "D",
-       "votes": 141870,
-       "percentage": 53.9,
-       "winner": false
+       "votes": 153868,
+       "percentage": 55.12,
+       "winner": true
       },
       {
        "name": "Mike LiPetri",
        "party": "O",
-       "votes": 115330,
-       "percentage": 43.8,
+       "votes": 124539,
+       "percentage": 44.61,
        "winner": false
       },
       {
        "name": "Mike LiPetri",
        "party": "R",
-       "votes": 106411,
-       "percentage": 40.4,
+       "votes": 114885,
+       "percentage": 41.15,
        "winner": false
       },
       {
        "name": "Mike LiPetri",
        "party": "O",
-       "votes": 8919,
-       "percentage": 3.4,
+       "votes": 9654,
+       "percentage": 3.46,
        "winner": false
       }
      ],
-     "totalVotes": 263411,
-     "winner": null,
-     "runoff": false
+     "totalVotes": 279156,
+     "winner": "Tom Suozzi",
+     "runoff": false,
+     "calledAt": "2026-12-11T05:55:51.364Z"
     },
     "headline": null,
     "latestPoll": null
@@ -19908,42 +19911,43 @@
       {
        "name": "Laura Gillen",
        "party": "D",
-       "votes": 146755,
-       "percentage": 55.3,
-       "winner": false
+       "votes": 165388,
+       "percentage": 56.41,
+       "winner": true
       },
       {
        "name": "Jeanine Driscoll",
        "party": "O",
-       "votes": 111878,
-       "percentage": 42.2,
+       "votes": 126776,
+       "percentage": 43.24,
        "winner": false
       },
       {
        "name": "Jeanine Driscoll",
        "party": "R",
        "votes": 103359,
-       "percentage": 39,
+       "percentage": 39.95,
        "winner": false
       },
       {
        "name": "Jeanine Driscoll",
        "party": "O",
        "votes": 8519,
-       "percentage": 3.2,
+       "percentage": 3.29,
        "winner": false
       },
       {
        "name": "Blay Tarnoff",
        "party": "L",
-       "votes": 637,
-       "percentage": 0.2,
+       "votes": 747,
+       "percentage": 0.25,
        "winner": false
       }
      ],
-     "totalVotes": 265169,
-     "winner": null,
-     "runoff": false
+     "totalVotes": 293199,
+     "winner": "Laura Gillen",
+     "runoff": false,
+     "calledAt": "2026-12-11T05:55:51.364Z"
     },
     "headline": null,
     "latestPoll": null
@@ -37955,6 +37959,27 @@
         "votes": 1713673,
         "percentage": 40.96,
         "winner": false
+       },
+       {
+        "name": "Cassandra Easton",
+        "party": "I",
+        "votes": 297,
+        "percentage": 0.01,
+        "winner": false
+       },
+       {
+        "name": "Elbert Arthur Bartell",
+        "party": "I",
+        "votes": 234,
+        "percentage": 0.01,
+        "winner": false
+       },
+       {
+        "name": "Christina Clement",
+        "party": "I",
+        "votes": 100,
+        "percentage": 0.01,
+        "winner": false
        }
       ],
       "totalVotes": 4183363,
@@ -53376,15 +53401,15 @@
        {
         "name": "Kathy Hochul",
         "party": "O",
-        "votes": 3765403,
-        "percentage": 60.15,
+        "votes": 3795641,
+        "percentage": 60.17,
         "winner": true
        },
        {
         "name": "Bruce Blakeman",
         "party": "O",
-        "votes": 2481823,
-        "percentage": 39.64,
+        "votes": 2499721,
+        "percentage": 39.62,
         "winner": false
        },
        {
@@ -53423,7 +53448,7 @@
         "winner": false
        }
       ],
-      "totalVotes": 6260408,
+      "totalVotes": 6308619,
       "winner": "Kathy Hochul",
       "runoff": false,
       "calledAt": "2026-11-07T18:31:35.884Z"
@@ -57593,8 +57618,8 @@
        {
         "name": "David Brock Smith",
         "party": "R",
-        "votes": 762717,
-        "percentage": 38.5,
+        "votes": 762718,
+        "percentage": 38.49,
         "winner": false
        },
        {
@@ -57612,7 +57637,7 @@
         "winner": false
        }
       ],
-      "totalVotes": 1981334,
+      "totalVotes": 1981335,
       "winner": "Jeff Merkley",
       "runoff": false,
       "calledAt": "2026-11-04T09:48:11.236Z"
@@ -57768,7 +57793,7 @@
        {
         "name": "Christine Drazan",
         "party": "R",
-        "votes": 869593,
+        "votes": 869594,
         "percentage": 43.63,
         "winner": false
        },
@@ -57780,7 +57805,7 @@
         "winner": false
        }
       ],
-      "totalVotes": 1993100,
+      "totalVotes": 1993101,
       "winner": "Tina Kotek",
       "runoff": false,
       "calledAt": "2026-11-04T11:02:27.573Z"
@@ -61288,11 +61313,6 @@
        "party": "R",
        "nominee": true,
        "partyName": "Republican Party"
-      },
-      {
-       "name": "Ted Brown",
-       "party": "L",
-       "nominee": false
       }
      ],
      "results": {
@@ -61535,10 +61555,9 @@
        "moe": 4.6,
        "values": {
         "Ken Paxton": 46,
-        "James Talarico": 49,
-        "Ted Brown": 1
+        "James Talarico": 49
        },
-       "other": null,
+       "other": 1,
        "undecided": 4
       },
       {
@@ -61551,10 +61570,9 @@
        "moe": 2.9,
        "values": {
         "Ken Paxton": 48,
-        "James Talarico": 48,
-        "Ted Brown": 2
+        "James Talarico": 48
        },
-       "other": null,
+       "other": 2,
        "undecided": 2
       },
       {
@@ -61567,10 +61585,9 @@
        "moe": null,
        "values": {
         "Ken Paxton": 48,
-        "James Talarico": 50,
-        "Ted Brown": 2
+        "James Talarico": 50
        },
-       "other": null,
+       "other": 2,
        "undecided": null
       },
       {
@@ -61628,8 +61645,7 @@
        "moe": 3.3,
        "values": {
         "Ken Paxton": 45,
-        "James Talarico": 48,
-        "Ted Brown": 0
+        "James Talarico": 48
        },
        "other": 0,
        "undecided": 6
@@ -61659,10 +61675,9 @@
        "moe": 3.2,
        "values": {
         "Ken Paxton": 49,
-        "James Talarico": 48,
-        "Ted Brown": 1
+        "James Talarico": 48
        },
-       "other": null,
+       "other": 1,
        "undecided": 2
       },
       {
@@ -61720,10 +61735,9 @@
        "moe": 4,
        "values": {
         "Ken Paxton": 45,
-        "James Talarico": 49,
-        "Ted Brown": 2
+        "James Talarico": 49
        },
-       "other": null,
+       "other": 2,
        "undecided": 4
       },
       {
@@ -61751,10 +61765,9 @@
        "moe": 2.2,
        "values": {
         "Ken Paxton": 47,
-        "James Talarico": 49,
-        "Ted Brown": 3
+        "James Talarico": 49
        },
-       "other": null,
+       "other": 3,
        "undecided": 1
       },
       {
@@ -61767,10 +61780,9 @@
        "moe": 3,
        "values": {
         "Ken Paxton": 45,
-        "James Talarico": 45,
-        "Ted Brown": 5
+        "James Talarico": 45
        },
-       "other": null,
+       "other": 5,
        "undecided": 5
       },
       {
@@ -61813,10 +61825,9 @@
        "moe": 4.3,
        "values": {
         "Ken Paxton": 45,
-        "James Talarico": 48,
-        "Ted Brown": 1
+        "James Talarico": 48
        },
-       "other": null,
+       "other": 1,
        "undecided": 5
       },
       {
@@ -61829,10 +61840,9 @@
        "moe": 3,
        "values": {
         "Ken Paxton": 48,
-        "James Talarico": 49,
-        "Ted Brown": 3
+        "James Talarico": 49
        },
-       "other": null,
+       "other": 3,
        "undecided": null
       },
       {
@@ -61860,10 +61870,9 @@
        "moe": 3.9,
        "values": {
         "Ken Paxton": 47,
-        "James Talarico": 51,
-        "Ted Brown": 2
+        "James Talarico": 51
        },
-       "other": null,
+       "other": 2,
        "undecided": null
       },
       {
@@ -61876,10 +61885,9 @@
        "moe": 6.5,
        "values": {
         "Ken Paxton": 43,
-        "James Talarico": 48,
-        "Ted Brown": 2
+        "James Talarico": 48
        },
-       "other": 2,
+       "other": 4,
        "undecided": 5
       },
       {
@@ -61922,10 +61930,9 @@
        "moe": 2.8,
        "values": {
         "Ken Paxton": 49,
-        "James Talarico": 48,
-        "Ted Brown": 2
+        "James Talarico": 48
        },
-       "other": null,
+       "other": 2,
        "undecided": 1
       },
       {
@@ -61938,10 +61945,9 @@
        "moe": 2.2,
        "values": {
         "Ken Paxton": 46,
-        "James Talarico": 48,
-        "Ted Brown": 3
+        "James Talarico": 48
        },
-       "other": null,
+       "other": 3,
        "undecided": 3
       },
       {
@@ -61969,10 +61975,9 @@
        "moe": null,
        "values": {
         "Ken Paxton": 44,
-        "James Talarico": 49,
-        "Ted Brown": 3
+        "James Talarico": 49
        },
-       "other": null,
+       "other": 3,
        "undecided": 4
       },
       {
@@ -61985,10 +61990,9 @@
        "moe": 3.6,
        "values": {
         "Ken Paxton": 47,
-        "James Talarico": 47,
-        "Ted Brown": 2
+        "James Talarico": 47
        },
-       "other": null,
+       "other": 2,
        "undecided": 4
       },
       {
@@ -62016,10 +62020,9 @@
        "moe": 2.9,
        "values": {
         "Ken Paxton": 44,
-        "James Talarico": 47,
-        "Ted Brown": 2
+        "James Talarico": 47
        },
-       "other": null,
+       "other": 2,
        "undecided": 8
       },
       {
@@ -62062,10 +62065,9 @@
        "moe": 3.3,
        "values": {
         "Ken Paxton": 47,
-        "James Talarico": 50,
-        "Ted Brown": 1
+        "James Talarico": 50
        },
-       "other": 2,
+       "other": 3,
        "undecided": null
       },
       {
@@ -62093,10 +62095,9 @@
        "moe": 3,
        "values": {
         "Ken Paxton": 45,
-        "James Talarico": 46,
-        "Ted Brown": 4
+        "James Talarico": 46
        },
-       "other": null,
+       "other": 4,
        "undecided": 5
       },
       {
@@ -62124,10 +62125,9 @@
        "moe": 3.5,
        "values": {
         "Ken Paxton": 44,
-        "James Talarico": 47,
-        "Ted Brown": 4
+        "James Talarico": 47
        },
-       "other": null,
+       "other": 4,
        "undecided": 5
       },
       {
@@ -62140,10 +62140,9 @@
        "moe": 4.5,
        "values": {
         "Ken Paxton": 45,
-        "James Talarico": 45,
-        "Ted Brown": 2
+        "James Talarico": 45
        },
-       "other": 2,
+       "other": 4,
        "undecided": 7
       },
       {
@@ -62171,10 +62170,9 @@
        "moe": 4,
        "values": {
         "Ken Paxton": 45,
-        "James Talarico": 47,
-        "Ted Brown": 8
+        "James Talarico": 47
        },
-       "other": null,
+       "other": 8,
        "undecided": null
       },
       {
@@ -62202,10 +62200,9 @@
        "moe": 3.6,
        "values": {
         "Ken Paxton": 44,
-        "James Talarico": 49,
-        "Ted Brown": 3
+        "James Talarico": 49
        },
-       "other": 1,
+       "other": 4,
        "undecided": 3
       },
       {
@@ -62233,10 +62230,9 @@
        "moe": 2.3,
        "values": {
         "Ken Paxton": 46,
-        "James Talarico": 47,
-        "Ted Brown": 3
+        "James Talarico": 47
        },
-       "other": null,
+       "other": 3,
        "undecided": 4
       },
       {
@@ -62249,10 +62245,9 @@
        "moe": 2.9,
        "values": {
         "Ken Paxton": 45,
-        "James Talarico": 46,
-        "Ted Brown": 3
+        "James Talarico": 46
        },
-       "other": null,
+       "other": 3,
        "undecided": 6
       },
       {
@@ -62265,10 +62260,9 @@
        "moe": 3,
        "values": {
         "Ken Paxton": 46,
-        "James Talarico": 47,
-        "Ted Brown": 2
+        "James Talarico": 47
        },
-       "other": null,
+       "other": 2,
        "undecided": 4
       },
       {
@@ -62311,10 +62305,9 @@
        "moe": 4,
        "values": {
         "Ken Paxton": 43,
-        "James Talarico": 46,
-        "Ted Brown": 3
+        "James Talarico": 46
        },
-       "other": null,
+       "other": 3,
        "undecided": 8
       },
       {
@@ -62327,10 +62320,9 @@
        "moe": 2.8,
        "values": {
         "Ken Paxton": 46,
-        "James Talarico": 47,
-        "Ted Brown": 2
+        "James Talarico": 47
        },
-       "other": null,
+       "other": 2,
        "undecided": 5
       },
       {
@@ -62388,10 +62380,9 @@
        "moe": 3.3,
        "values": {
         "Ken Paxton": 42,
-        "James Talarico": 48,
-        "Ted Brown": 1
+        "James Talarico": 48
        },
-       "other": 1,
+       "other": 2,
        "undecided": 7
       },
       {
@@ -62404,10 +62395,9 @@
        "moe": 2.8,
        "values": {
         "Ken Paxton": 39,
-        "James Talarico": 42,
-        "Ted Brown": 3
+        "James Talarico": 42
        },
-       "other": 1,
+       "other": 4,
        "undecided": 14
       },
       {
@@ -62465,10 +62455,9 @@
        "moe": 2.8,
        "values": {
         "Ken Paxton": 45,
-        "James Talarico": 47,
-        "Ted Brown": 2
+        "James Talarico": 47
        },
-       "other": null,
+       "other": 2,
        "undecided": 6
       },
       {
@@ -62496,10 +62485,9 @@
        "moe": 3.4,
        "values": {
         "Ken Paxton": 40,
-        "James Talarico": 45,
-        "Ted Brown": 1
+        "James Talarico": 45
        },
-       "other": null,
+       "other": 1,
        "undecided": 14
       },
       {
@@ -62557,10 +62545,9 @@
        "moe": 2.8,
        "values": {
         "Ken Paxton": 43,
-        "James Talarico": 42,
-        "Ted Brown": 3
+        "James Talarico": 42
        },
-       "other": 3,
+       "other": 6,
        "undecided": 10
       },
       {
@@ -62603,10 +62590,9 @@
        "moe": 2.8,
        "values": {
         "Ken Paxton": 44,
-        "James Talarico": 47,
-        "Ted Brown": 1
+        "James Talarico": 47
        },
-       "other": 3,
+       "other": 4,
        "undecided": 7
       },
       {
@@ -62619,10 +62605,9 @@
        "moe": null,
        "values": {
         "Ken Paxton": 38,
-        "James Talarico": 45,
-        "Ted Brown": 3
+        "James Talarico": 45
        },
-       "other": null,
+       "other": 3,
        "undecided": 14
       },
       {
@@ -62635,10 +62620,9 @@
        "moe": 2.8,
        "values": {
         "Ken Paxton": 45,
-        "James Talarico": 45,
-        "Ted Brown": 2
+        "James Talarico": 45
        },
-       "other": null,
+       "other": 2,
        "undecided": 8
       },
       {
@@ -62681,10 +62665,9 @@
        "moe": 3.3,
        "values": {
         "Ken Paxton": 43,
-        "James Talarico": 44,
-        "Ted Brown": 5
+        "James Talarico": 44
        },
-       "other": null,
+       "other": 5,
        "undecided": 7
       },
       {
@@ -62712,10 +62695,9 @@
        "moe": 2.5,
        "values": {
         "Ken Paxton": 46,
-        "James Talarico": 44,
-        "Ted Brown": 3
+        "James Talarico": 44
        },
-       "other": null,
+       "other": 3,
        "undecided": 7
       },
       {
@@ -62820,11 +62802,6 @@
        "party": "R",
        "nominee": true,
        "partyName": "Republican Party of Texas"
-      },
-      {
-       "name": "Pat Dixon",
-       "party": "L",
-       "nominee": false
       }
      ],
      "results": {
@@ -63007,10 +62984,9 @@
        "moe": 4.6,
        "values": {
         "Greg Abbott": 46,
-        "Gina Hinojosa": 44,
-        "Pat Dixon": 2
+        "Gina Hinojosa": 44
        },
-       "other": null,
+       "other": 2,
        "undecided": 8
       },
       {
@@ -63023,10 +62999,9 @@
        "moe": null,
        "values": {
         "Greg Abbott": 50,
-        "Gina Hinojosa": 49,
-        "Pat Dixon": 1
+        "Gina Hinojosa": 49
        },
-       "other": null,
+       "other": 1,
        "undecided": null
       },
       {
@@ -63084,10 +63059,9 @@
        "moe": 3.3,
        "values": {
         "Greg Abbott": 49,
-        "Gina Hinojosa": 47,
-        "Pat Dixon": 1
+        "Gina Hinojosa": 47
        },
-       "other": 1,
+       "other": 2,
        "undecided": 3
       },
       {
@@ -63115,10 +63089,9 @@
        "moe": 3.2,
        "values": {
         "Greg Abbott": 51,
-        "Gina Hinojosa": 46,
-        "Pat Dixon": 1
+        "Gina Hinojosa": 46
        },
-       "other": null,
+       "other": 1,
        "undecided": 2
       },
       {
@@ -63146,10 +63119,9 @@
        "moe": 4,
        "values": {
         "Greg Abbott": 48,
-        "Gina Hinojosa": 47,
-        "Pat Dixon": 2
+        "Gina Hinojosa": 47
        },
-       "other": null,
+       "other": 2,
        "undecided": 4
       },
       {
@@ -63177,10 +63149,9 @@
        "moe": 2.2,
        "values": {
         "Greg Abbott": 50,
-        "Gina Hinojosa": 47,
-        "Pat Dixon": 2
+        "Gina Hinojosa": 47
        },
-       "other": null,
+       "other": 2,
        "undecided": 1
       },
       {
@@ -63223,10 +63194,9 @@
        "moe": 4.3,
        "values": {
         "Greg Abbott": 48,
-        "Gina Hinojosa": 46,
-        "Pat Dixon": 1
+        "Gina Hinojosa": 46
        },
-       "other": null,
+       "other": 1,
        "undecided": 5
       },
       {
@@ -63239,10 +63209,9 @@
        "moe": 3,
        "values": {
         "Greg Abbott": 49,
-        "Gina Hinojosa": 45,
-        "Pat Dixon": 1
+        "Gina Hinojosa": 45
        },
-       "other": null,
+       "other": 1,
        "undecided": 4
       },
       {
@@ -63270,10 +63239,9 @@
        "moe": 3.9,
        "values": {
         "Greg Abbott": 51,
-        "Gina Hinojosa": 48,
-        "Pat Dixon": 1
+        "Gina Hinojosa": 48
        },
-       "other": null,
+       "other": 1,
        "undecided": null
       },
       {
@@ -63286,10 +63254,9 @@
        "moe": 6.5,
        "values": {
         "Greg Abbott": 46,
-        "Gina Hinojosa": 45,
-        "Pat Dixon": 2
+        "Gina Hinojosa": 45
        },
-       "other": 2,
+       "other": 4,
        "undecided": 5
       },
       {
@@ -63317,10 +63284,9 @@
        "moe": 2.2,
        "values": {
         "Greg Abbott": 49,
-        "Gina Hinojosa": 46,
-        "Pat Dixon": 2
+        "Gina Hinojosa": 46
        },
-       "other": null,
+       "other": 2,
        "undecided": 3
       },
       {
@@ -63348,10 +63314,9 @@
        "moe": null,
        "values": {
         "Greg Abbott": 48,
-        "Gina Hinojosa": 46,
-        "Pat Dixon": 3
+        "Gina Hinojosa": 46
        },
-       "other": null,
+       "other": 3,
        "undecided": 3
       },
       {
@@ -63379,10 +63344,9 @@
        "moe": 3.5,
        "values": {
         "Greg Abbott": 45,
-        "Gina Hinojosa": 47,
-        "Pat Dixon": 4
+        "Gina Hinojosa": 47
        },
-       "other": null,
+       "other": 4,
        "undecided": 4
       },
       {
@@ -63425,10 +63389,9 @@
        "moe": 3.3,
        "values": {
         "Greg Abbott": 48,
-        "Gina Hinojosa": 49,
-        "Pat Dixon": 1
+        "Gina Hinojosa": 49
        },
-       "other": 2,
+       "other": 3,
        "undecided": null
       },
       {
@@ -63471,10 +63434,9 @@
        "moe": 3.5,
        "values": {
         "Greg Abbott": 46,
-        "Gina Hinojosa": 44,
-        "Pat Dixon": 4
+        "Gina Hinojosa": 44
        },
-       "other": null,
+       "other": 4,
        "undecided": 5
       },
       {
@@ -63487,10 +63449,9 @@
        "moe": 4.5,
        "values": {
         "Greg Abbott": 48,
-        "Gina Hinojosa": 44,
-        "Pat Dixon": 1
+        "Gina Hinojosa": 44
        },
-       "other": 1,
+       "other": 2,
        "undecided": 6
       },
       {
@@ -63503,10 +63464,9 @@
        "moe": 4,
        "values": {
         "Greg Abbott": 49,
-        "Gina Hinojosa": 44,
-        "Pat Dixon": 6
+        "Gina Hinojosa": 44
        },
-       "other": null,
+       "other": 6,
        "undecided": null
       },
       {
@@ -63534,10 +63494,9 @@
        "moe": 3.6,
        "values": {
         "Greg Abbott": 50,
-        "Gina Hinojosa": 46,
-        "Pat Dixon": 2
+        "Gina Hinojosa": 46
        },
-       "other": 1,
+       "other": 3,
        "undecided": 2
       },
       {
@@ -63565,10 +63524,9 @@
        "moe": 2.3,
        "values": {
         "Greg Abbott": 49,
-        "Gina Hinojosa": 45,
-        "Pat Dixon": 2
+        "Gina Hinojosa": 45
        },
-       "other": null,
+       "other": 2,
        "undecided": 4
       },
       {
@@ -63581,10 +63539,9 @@
        "moe": 3,
        "values": {
         "Greg Abbott": 49,
-        "Gina Hinojosa": 46,
-        "Pat Dixon": 2
+        "Gina Hinojosa": 46
        },
-       "other": null,
+       "other": 2,
        "undecided": 4
       },
       {
@@ -63612,10 +63569,9 @@
        "moe": 4,
        "values": {
         "Greg Abbott": 48,
-        "Gina Hinojosa": 41,
-        "Pat Dixon": 1
+        "Gina Hinojosa": 41
        },
-       "other": 2,
+       "other": 3,
        "undecided": 8
       },
       {
@@ -63673,10 +63629,9 @@
        "moe": 3.3,
        "values": {
         "Greg Abbott": 49,
-        "Gina Hinojosa": 42,
-        "Pat Dixon": 1
+        "Gina Hinojosa": 42
        },
-       "other": 2,
+       "other": 3,
        "undecided": 6
       },
       {
@@ -63689,10 +63644,9 @@
        "moe": 2.83,
        "values": {
         "Greg Abbott": 45,
-        "Gina Hinojosa": 40,
-        "Pat Dixon": 3
+        "Gina Hinojosa": 40
        },
-       "other": 2,
+       "other": 5,
        "undecided": 10
       },
       {
@@ -63765,10 +63719,9 @@
        "moe": 2.8,
        "values": {
         "Greg Abbott": 49,
-        "Gina Hinojosa": 43,
-        "Pat Dixon": 3
+        "Gina Hinojosa": 43
        },
-       "other": null,
+       "other": 3,
        "undecided": 5
       },
       {
@@ -63826,10 +63779,9 @@
        "moe": 2.8,
        "values": {
         "Greg Abbott": 47,
-        "Gina Hinojosa": 40,
-        "Pat Dixon": 1
+        "Gina Hinojosa": 40
        },
-       "other": 2,
+       "other": 3,
        "undecided": 10
       },
       {
@@ -63872,10 +63824,9 @@
        "moe": 2.8,
        "values": {
         "Greg Abbott": 46,
-        "Gina Hinojosa": 41,
-        "Pat Dixon": 1
+        "Gina Hinojosa": 41
        },
-       "other": 2,
+       "other": 3,
        "undecided": 9
       },
       {
@@ -63903,10 +63854,9 @@
        "moe": 2.8,
        "values": {
         "Greg Abbott": 49,
-        "Gina Hinojosa": 43,
-        "Pat Dixon": 3
+        "Gina Hinojosa": 43
        },
-       "other": null,
+       "other": 3,
        "undecided": 5
       },
       {
@@ -63979,10 +63929,9 @@
        "moe": 3.1,
        "values": {
         "Greg Abbott": 46,
-        "Gina Hinojosa": 43,
-        "Pat Dixon": 6
+        "Gina Hinojosa": 43
        },
-       "other": null,
+       "other": 6,
        "undecided": 5
       },
       {
@@ -63995,10 +63944,9 @@
        "moe": 2.5,
        "values": {
         "Greg Abbott": 49,
-        "Gina Hinojosa": 42,
-        "Pat Dixon": 3
+        "Gina Hinojosa": 42
        },
-       "other": null,
+       "other": 3,
        "undecided": 6
       },
       {
