@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T23:39:09.563Z",
+ "generatedAt": "2026-12-13T05:59:06.821Z",
  "electionDate": "2026-11-03",
  "source": {
   "name": "Wikipedia",
@@ -12339,7 +12339,7 @@
     "url": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida#District_27",
     "candidates": [
      {
-      "name": "Maria Elvira Salazar",
+      "name": "María Elvira Salazar",
       "party": "R",
       "nominee": true,
       "partyName": "Republican Party"
@@ -12361,7 +12361,7 @@
       "population": "LV",
       "moe": null,
       "values": {
-       "Maria Elvira Salazar": 47,
+       "María Elvira Salazar": 47,
        "Eliott Rodriguez": 46
       },
       "other": null,
@@ -12376,7 +12376,7 @@
       "population": "LV",
       "moe": 4,
       "values": {
-       "Maria Elvira Salazar": 45,
+       "María Elvira Salazar": 45,
        "Eliott Rodriguez": 45
       },
       "other": null,
@@ -12391,7 +12391,7 @@
       "population": "RV",
       "moe": 4.61,
       "values": {
-       "Maria Elvira Salazar": 46,
+       "María Elvira Salazar": 46,
        "Eliott Rodriguez": 43
       },
       "other": null,
@@ -12425,10 +12425,10 @@
      "basis": "latest-poll",
      "detail": "Most recent poll: Tulchin Research (D), September 8–13, 2026",
      "values": {
-      "Maria Elvira Salazar": 47,
+      "María Elvira Salazar": 47,
       "Eliott Rodriguez": 46
      },
-     "leader": "Maria Elvira Salazar",
+     "leader": "María Elvira Salazar",
      "margin": 1
     },
     "latestPoll": "2026-09-13"
@@ -57709,7 +57709,7 @@
         "name": "David Brock Smith",
         "party": "R",
         "votes": 762718,
-        "percentage": 38.49,
+        "percentage": 38.5,
         "winner": false
        },
        {
@@ -60411,7 +60411,7 @@
        "undecided": 2
       },
       {
-       "pollster": "Public Opinon Strategies (R)",
+       "pollster": "Public Opinion Strategies (R)",
        "dates": "October 12–16, 2026",
        "start": "2026-10-12",
        "end": "2026-10-16",
