@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T05:59:06.821Z",
+ "generatedAt": "2026-12-13T21:47:48.626Z",
  "electionDate": "2026-11-03",
  "source": {
   "name": "Wikipedia",
@@ -12864,7 +12864,7 @@
        "name": "Houston Gaines",
        "party": "R",
        "votes": 174845,
-       "percentage": 53.64,
+       "percentage": 53.63,
        "winner": true
       },
       {
@@ -12875,7 +12875,7 @@
        "winner": false
       }
      ],
-     "totalVotes": 325970,
+     "totalVotes": 326002,
      "winner": "Houston Gaines",
      "runoff": false,
      "calledAt": "2026-11-07T00:41:03.237Z"
@@ -18947,7 +18947,7 @@
        "name": "Seamus Patrick O'Toole",
        "party": "O",
        "votes": 5269,
-       "percentage": 1.56,
+       "percentage": 1.57,
        "winner": false
       }
      ],
@@ -31966,7 +31966,7 @@
    {
     "source": "Result",
     "D": 260,
-    "R": 173,
+    "R": 175,
     "tossup": 0
    }
   ],
@@ -38048,27 +38048,6 @@
         "party": "R",
         "votes": 1713673,
         "percentage": 40.96,
-        "winner": false
-       },
-       {
-        "name": "Cassandra Easton",
-        "party": "I",
-        "votes": 297,
-        "percentage": 0.01,
-        "winner": false
-       },
-       {
-        "name": "Elbert Arthur Bartell",
-        "party": "I",
-        "votes": 234,
-        "percentage": 0.01,
-        "winner": false
-       },
-       {
-        "name": "Christina Clement",
-        "party": "I",
-        "votes": 100,
-        "percentage": 0.01,
         "winner": false
        }
       ],
