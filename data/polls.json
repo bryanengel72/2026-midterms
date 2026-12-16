@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T21:47:48.626Z",
+ "generatedAt": "2026-12-16T05:58:50.657Z",
  "electionDate": "2026-11-03",
  "source": {
   "name": "Wikipedia",
@@ -17603,7 +17603,7 @@
        "winner": true
       },
       {
-       "name": "Carrie Ann Buck",
+       "name": "Carrie Buck",
        "party": "R",
        "votes": 90024,
        "percentage": 37.59,
@@ -25908,21 +25908,21 @@
       {
        "name": "Joe Wilson",
        "party": "R",
-       "votes": 147791,
-       "percentage": 49.82,
+       "votes": 147785,
+       "percentage": 49.8,
        "winner": true
       },
       {
        "name": "Zyon Khalifa",
        "party": "D",
-       "votes": 144865,
-       "percentage": 48.83,
+       "votes": 144945,
+       "percentage": 48.85,
        "winner": false
       },
       {
        "name": "Dayna Alane Smith",
        "party": "O",
-       "votes": 3674,
+       "votes": 3673,
        "percentage": 1.24,
        "winner": false
       }
