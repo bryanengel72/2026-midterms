@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T00:12:58.887Z",
+ "generatedAt": "2026-12-17T19:46:27.861Z",
  "electionDate": "2026-11-03",
  "source": {
   "name": "Wikipedia",
@@ -64570,14 +64570,14 @@
         "name": "Shelley Moore Capito",
         "party": "R",
         "votes": 266772,
-        "percentage": 58.3,
+        "percentage": 58.28,
         "winner": true
        },
        {
         "name": "Rachel Fetty Anderson",
         "party": "D",
         "votes": 173656,
-        "percentage": 37.95,
+        "percentage": 37.94,
         "winner": false
        },
        {
@@ -64588,7 +64588,7 @@
         "winner": false
        }
       ],
-      "totalVotes": 457611,
+      "totalVotes": 457746,
       "winner": "Shelley Moore Capito",
       "runoff": false,
       "calledAt": "2026-11-04T06:05:40.683Z"
