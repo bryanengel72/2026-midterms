@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T00:41:44.945Z",
+ "generatedAt": "2026-12-19T12:21:19.815Z",
  "electionDate": "2026-11-03",
  "source": {
   "name": "Wikipedia",
@@ -19925,14 +19925,14 @@
       {
        "name": "Jeanine Driscoll",
        "party": "R",
-       "votes": 103359,
+       "votes": 117137,
        "percentage": 39.95,
        "winner": false
       },
       {
        "name": "Jeanine Driscoll",
        "party": "O",
-       "votes": 8519,
+       "votes": 9639,
        "percentage": 3.29,
        "winner": false
       },
