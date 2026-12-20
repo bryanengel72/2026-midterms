@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T21:25:06.667Z",
+ "generatedAt": "2026-12-20T19:22:10.766Z",
  "electionDate": "2026-11-03",
  "source": {
   "name": "Wikipedia",
@@ -58126,25 +58126,25 @@
         "name": "Josh Shapiro",
         "party": "D",
         "votes": 3039839,
-        "percentage": 60.56,
+        "percentage": 60.47,
         "winner": true
        },
        {
         "name": "Stacy Garrity",
         "party": "R",
         "votes": 1914502,
-        "percentage": 38.14,
+        "percentage": 38.09,
         "winner": false
        },
        {
         "name": "Ken Krawchuk",
         "party": "L",
         "votes": 64994,
-        "percentage": 1.3,
+        "percentage": 1.29,
         "winner": false
        }
       ],
-      "totalVotes": 5019335,
+      "totalVotes": 5026640,
       "winner": "Josh Shapiro",
       "runoff": false,
       "calledAt": "2026-11-04T14:51:41.043Z"
