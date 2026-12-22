@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T19:22:10.766Z",
+ "generatedAt": "2026-12-22T19:24:10.914Z",
  "electionDate": "2026-11-03",
  "source": {
   "name": "Wikipedia",
@@ -47182,48 +47182,6 @@
         "party": "G",
         "votes": 17624,
         "percentage": 0.37,
-        "winner": false
-       },
-       {
-        "name": "Kimberly Ruby-Ann Thomas",
-        "party": "I",
-        "votes": 24,
-        "percentage": 0,
-        "winner": false
-       },
-       {
-        "name": "Evan Sebastian Space",
-        "party": "I",
-        "votes": 13,
-        "percentage": 0,
-        "winner": false
-       },
-       {
-        "name": "Cecelia Lea Adkins",
-        "party": "I",
-        "votes": 2,
-        "percentage": 0,
-        "winner": false
-       },
-       {
-        "name": "Joseph Michael Hunt",
-        "party": "I",
-        "votes": 2,
-        "percentage": 0,
-        "winner": false
-       },
-       {
-        "name": "William James Stahl",
-        "party": "I",
-        "votes": 2,
-        "percentage": 0,
-        "winner": false
-       },
-       {
-        "name": "Justin Paul Blackburn",
-        "party": "I",
-        "votes": 1,
-        "percentage": 0,
         "winner": false
        }
       ],
