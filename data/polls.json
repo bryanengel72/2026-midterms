@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T19:03:26.794Z",
+ "generatedAt": "2026-12-25T18:46:17.483Z",
  "electionDate": "2026-11-03",
  "source": {
   "name": "Wikipedia",
@@ -24542,18 +24542,18 @@
        "name": "Bob Harvie",
        "party": "D",
        "votes": 189926,
-       "percentage": 52.88,
+       "percentage": 52.69,
        "winner": true
       },
       {
        "name": "Brian Fitzpatrick",
        "party": "R",
        "votes": 169255,
-       "percentage": 47.12,
+       "percentage": 46.95,
        "winner": false
       }
      ],
-     "totalVotes": 359181,
+     "totalVotes": 360476,
      "winner": "Bob Harvie",
      "runoff": false,
      "calledAt": "2026-11-30T22:40:23.709Z"
@@ -24765,18 +24765,18 @@
        "name": "Bob Brooks",
        "party": "D",
        "votes": 166667,
-       "percentage": 56.29,
+       "percentage": 56.16,
        "winner": true
       },
       {
        "name": "Ryan Mackenzie",
        "party": "R",
        "votes": 129432,
-       "percentage": 43.71,
+       "percentage": 43.61,
        "winner": false
       }
      ],
-     "totalVotes": 296099,
+     "totalVotes": 296779,
      "winner": "Bob Brooks",
      "runoff": false,
      "calledAt": "2026-11-30T22:40:23.709Z"
@@ -25003,18 +25003,18 @@
        "name": "Paige Cognetti",
        "party": "D",
        "votes": 154060,
-       "percentage": 54.48,
+       "percentage": 54.36,
        "winner": true
       },
       {
        "name": "Rob Bresnahan",
        "party": "R",
        "votes": 128739,
-       "percentage": 45.52,
+       "percentage": 45.43,
        "winner": false
       }
      ],
-     "totalVotes": 282799,
+     "totalVotes": 283381,
      "winner": "Paige Cognetti",
      "runoff": false,
      "calledAt": "2026-11-08T01:19:26.271Z"
@@ -25256,18 +25256,18 @@
        "name": "Janelle Stelson",
        "party": "D",
        "votes": 175175,
-       "percentage": 55.19,
+       "percentage": 55.01,
        "winner": true
       },
       {
        "name": "Scott Perry",
        "party": "R",
        "votes": 142253,
-       "percentage": 44.81,
+       "percentage": 44.67,
        "winner": false
       }
      ],
-     "totalVotes": 317428,
+     "totalVotes": 318448,
      "winner": "Janelle Stelson",
      "runoff": false,
      "calledAt": "2026-11-08T01:19:26.271Z"
@@ -25401,18 +25401,18 @@
        "name": "Lloyd Smucker",
        "party": "R",
        "votes": 167894,
-       "percentage": 55.39,
+       "percentage": 55.33,
        "winner": true
       },
       {
        "name": "Nancy Mannion",
        "party": "D",
        "votes": 135225,
-       "percentage": 44.61,
+       "percentage": 44.56,
        "winner": false
       }
      ],
-     "totalVotes": 303119,
+     "totalVotes": 303466,
      "winner": "Lloyd Smucker",
      "runoff": false,
      "calledAt": "2026-11-30T22:40:23.709Z"
@@ -25537,18 +25537,18 @@
        "name": "Mike Kelly",
        "party": "R",
        "votes": 154693,
-       "percentage": 53.83,
+       "percentage": 53.75,
        "winner": true
       },
       {
        "name": "Justin Wagner",
        "party": "D",
        "votes": 132690,
-       "percentage": 46.17,
+       "percentage": 46.1,
        "winner": false
       }
      ],
-     "totalVotes": 287383,
+     "totalVotes": 287814,
      "winner": "Mike Kelly",
      "runoff": false,
      "calledAt": "2026-11-30T22:40:23.709Z"
