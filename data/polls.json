@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T18:46:17.483Z",
+ "generatedAt": "2026-12-28T11:41:51.008Z",
  "electionDate": "2026-11-03",
  "source": {
   "name": "Wikipedia",
@@ -58990,7 +58990,7 @@
      "results": {
       "candidates": [
        {
-        "name": "Helena Buonanno Foulkes",
+        "name": "Helena Foulkes",
         "party": "D",
         "votes": 207600,
         "percentage": 57.71,
@@ -59026,9 +59026,9 @@
        }
       ],
       "totalVotes": 359709,
-      "winner": "Helena Buonanno Foulkes",
+      "winner": "Helena Foulkes",
       "runoff": false,
-      "calledAt": "2026-11-12T00:47:35.614Z"
+      "calledAt": "2026-12-28T11:41:51.008Z"
      },
      "ratings": [
       {
